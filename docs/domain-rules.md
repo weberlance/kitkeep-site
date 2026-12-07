@@ -179,6 +179,7 @@ These rules apply to every `name`, `description` and `recommendation`, in every 
   - no template file on `main` is missing from the pull request;
   - a template file whose parsed JSON differs from `main` has a higher `version`, and no `version` is lower than on `main`;
   - no item or template that is retired on `main` is un-retired;
+  - `templates/requests.json` exists and is valid: an object with only `fulfilled`, whose keys are request ids (UUIDs) and whose entries have only `templateId` (naming a file in `templates/v1/`), `added` (a `YYYY-MM-DD` date) and an optional `kind` (`new` or `existing`), within the size limit in 2.1;
   - the site builds, including the catalog.
 - **Licenses:** template content (`templates/`) is released under CC0; the site's code is under MIT. The app shows template texts without room for credits, and CC0 means nobody has to be credited.
 - **Contributions:** a pull request template:

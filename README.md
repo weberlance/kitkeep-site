@@ -10,7 +10,7 @@ Use Node.js 26 (`nvm use` reads `.nvmrc`). There are no dependencies.
 |---|---|
 | `npm ci` | Sets up the project from the lockfile |
 | `npm test` | Runs the tests |
-| `npm run check` | Validates the template files and compares them with `origin/main` (run `git fetch origin main` first) |
+| `npm run check` | Validates the template files and `templates/requests.json`, and compares the templates with `origin/main` (run `git fetch origin main` first) |
 | `npm run build` | Builds the site into `dist/` |
 | `npm run serve` | Previews `dist/` under `/kitkeep-site/` |
 
@@ -20,6 +20,7 @@ Options are passed after `--`, for example `npm run build -- --templates test/fi
 - `--out <dir>` (`build`): the output folder, by default `dist`
 - `--config <file>` (`build`): the site configuration, by default `site.config.json`
 - `--base <ref>` (`check`): the ref to compare templates with, by default `origin/main`
+- `--requests <file>` (`check`): the request results file, by default `templates/requests.json`
 - `--out <dir>` and `--port <number>` (`serve`): the folder to serve, by default `dist`, and the port, by default `8080`
 
 ## Site configuration
@@ -32,6 +33,7 @@ Options are passed after `--`, for example `npm run build -- --templates test/fi
 ## Where the rules are
 
 - `docs/domain-rules.md`: the business rules, including the data contract with the app (section 2)
+- `TEMPLATE_RULES.md`: how to write a template, and `schema/template.schema.json`, its format as JSON Schema
 - `docs/decisions/`: earlier decisions and their reasons
 - `docs/open-questions.md`: unanswered questions
 - `docs/plans/`: plans still to be implemented
