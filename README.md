@@ -20,7 +20,7 @@ Options are passed after `--`, for example `npm run build -- --templates test/fi
 - `--out <dir>` (`build`): the output folder, by default `dist`
 - `--config <file>` (`build`): the site configuration, by default `site.config.json`
 - `--base <ref>` (`check`): the ref to compare templates with, by default `origin/main`
-- `--requests <file>` (`check`): the request results file, by default `templates/requests.json`
+- `--requests <file>` (`check`, `build`): the request results file, by default `templates/requests.json`; the build publishes it at `templates/requests.json`
 - `--out <dir>` and `--port <number>` (`serve`): the folder to serve, by default `dist`, and the port, by default `8080`
 
 ## Site configuration
@@ -29,6 +29,7 @@ Options are passed after `--`, for example `npm run build -- --templates test/fi
 
 - `appStoreUrl` and `googlePlayUrl`: each a URL, or `null` to hide that store button
 - `supportEmail`: the support address
+- `templateRequests` (optional): the HTTPS address where the app sends template requests. The build writes it into the catalog; leave it out or set it to `null` to turn requests off (domain rules, 2.2)
 
 ## Where the rules are
 

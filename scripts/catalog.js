@@ -15,8 +15,10 @@ function compareById(a, b) {
   return a.id > b.id ? 1 : 0;
 }
 
-// `templates` holds the parsed template objects. Returns the text of catalog.json.
-export function generateCatalog(templates) {
+// `templates` holds the parsed template objects. `requestUrl`, when set, is
+// where the app sends template requests (site.config.json, templateRequests).
+// Returns the text of catalog.json.
+export function generateCatalog(templates, { requestUrl } = {}) {
   const entries = templates
     .filter((template) => !isRetired(template))
     .map((template) => ({
@@ -27,7 +29,9 @@ export function generateCatalog(templates) {
       description: template.description,
     }))
     .sort(compareById);
-  return `${JSON.stringify({ format: 'kitkeep-catalog', templates: entries }, null, 2)}\n`;
+  const catalog = { format: 'kitkeep-catalog', templates: entries };
+  if (requestUrl) catalog.templateRequests = { url: requestUrl };
+  return `${JSON.stringify(catalog, null, 2)}\n`;
 }
 
 const ENTRY_FIELDS = ['id', 'version', 'itemCount', 'name', 'description'];

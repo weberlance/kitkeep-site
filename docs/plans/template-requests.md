@@ -31,10 +31,10 @@ The site's part of KitKeep's template requests: the rules the generation model f
 - [x] Done when: all Validation Commands pass, and the checks fail for a malformed `requests.json` and for a template that breaks a text rule.
 
 ### Task 2: Publishing `requests.json` and the catalog field
-- [ ] Make the build copy `templates/requests.json` to `dist/templates/requests.json`.
-- [ ] Support an optional `templateRequests` field in `site.config.json` (an HTTPS URL), which the build writes into the generated catalog. Test: with the field, the catalog has it; without it, the catalog is unchanged; a non-HTTPS URL fails the build.
-- [ ] Describe `requests.json` and the catalog field in `docs/domain-rules.md` section 2.
-- [ ] Done when: all Validation Commands pass, and `dist/` has `templates/requests.json`.
+- [x] Make the build copy `templates/requests.json` to `dist/templates/requests.json`.
+- [x] Support an optional `templateRequests` field in `site.config.json` (an HTTPS URL), which the build writes into the generated catalog. Test: with the field, the catalog has it; without it, the catalog is unchanged; a non-HTTPS URL fails the build.
+- [x] Describe `requests.json` and the catalog field in `docs/domain-rules.md` section 2.
+- [x] Done when: all Validation Commands pass, and `dist/` has `templates/requests.json`.
 
 ### Task 3: Turn on the request address
 Needs the Worker deployed by Task 5 of the template request system plan.
