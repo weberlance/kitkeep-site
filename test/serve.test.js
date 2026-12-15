@@ -37,7 +37,10 @@ describe('npm run serve', () => {
     work = mkdtempSync(join(tmpdir(), 'kitkeep-serve-'));
     out = join(work, 'dist');
     writeFileSync(join(work, 'secret.txt'), 'outside');
-    const built = spawnSync(process.execPath, ['scripts/build.js', '--out', out, '--templates', FIXTURES], { cwd: ROOT, encoding: 'utf8' });
+    // The tests' own requests.json: the repo's file names real templates, which FIXTURES doesn't have.
+    const requests = join(work, 'requests.json');
+    writeFileSync(requests, JSON.stringify({ fulfilled: {} }));
+    const built = spawnSync(process.execPath, ['scripts/build.js', '--out', out, '--templates', FIXTURES, '--requests', requests], { cwd: ROOT, encoding: 'utf8' });
     assert.equal(built.status, 0, built.stderr);
 
     server = spawn(process.execPath, ['scripts/serve.js', '--out', out, '--port', '0'], { cwd: ROOT });

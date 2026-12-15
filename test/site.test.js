@@ -15,6 +15,9 @@ const FOOTER = 'Templates are suggestions from the KitKeep community, not profes
 const SUPPORT = 'help@example.com';
 
 let work;
+// An empty requests.json of the tests' own: the repo's file names real templates,
+// which the fixture folders don't have.
+let requests;
 let configCount = 0;
 
 function build(settings = {}, templates = FIXTURES) {
@@ -24,7 +27,7 @@ function build(settings = {}, templates = FIXTURES) {
   writeFileSync(config, JSON.stringify({ appStoreUrl: null, googlePlayUrl: null, supportEmail: SUPPORT, ...settings }));
   const result = spawnSync(
     process.execPath,
-    ['scripts/build.js', '--out', out, '--config', config, '--templates', templates],
+    ['scripts/build.js', '--out', out, '--config', config, '--templates', templates, '--requests', requests],
     { cwd: ROOT, encoding: 'utf8' },
   );
   assert.equal(result.status, 0, result.stderr);
@@ -56,7 +59,11 @@ function languageBlock(page, language) {
   return match[1];
 }
 
-before(() => { work = mkdtempSync(join(tmpdir(), 'kitkeep-site-')); });
+before(() => {
+  work = mkdtempSync(join(tmpdir(), 'kitkeep-site-'));
+  requests = join(work, 'requests.json');
+  writeFileSync(requests, JSON.stringify({ fulfilled: {} }));
+});
 after(() => { rmSync(work, { recursive: true, force: true }); });
 
 describe('the built pages', () => {
@@ -259,13 +266,13 @@ describe('store buttons', () => {
   it('fails the build on a store link that is not https', () => {
     const config = join(work, 'bad-config.json');
     writeFileSync(config, JSON.stringify({ appStoreUrl: 'http://example.com', googlePlayUrl: null, supportEmail: null }));
-    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', join(work, 'bad'), '--config', config, '--templates', FIXTURES], { cwd: ROOT, encoding: 'utf8' });
+    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', join(work, 'bad'), '--config', config, '--templates', FIXTURES, '--requests', requests], { cwd: ROOT, encoding: 'utf8' });
     assert.equal(result.status, 1);
     assert.match(result.stderr, /appStoreUrl: must be an https:\/\/ URL or null/);
   });
 
   it('fails the build on a missing configuration file', () => {
-    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', join(work, 'bad'), '--config', join(work, 'nope.json'), '--templates', FIXTURES], { cwd: ROOT, encoding: 'utf8' });
+    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', join(work, 'bad'), '--config', join(work, 'nope.json'), '--templates', FIXTURES, '--requests', requests], { cwd: ROOT, encoding: 'utf8' });
     assert.equal(result.status, 1);
     assert.match(result.stderr, /can't be read/);
   });
@@ -354,7 +361,7 @@ describe('the privacy and support pages', () => {
     const config = join(work, 'no-email.json');
     const target = join(work, 'no-email-out');
     writeFileSync(config, JSON.stringify({ appStoreUrl: null, googlePlayUrl: null, supportEmail: null }));
-    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', target, '--config', config, '--templates', FIXTURES], { cwd: ROOT, encoding: 'utf8' });
+    const result = spawnSync(process.execPath, ['scripts/build.js', '--out', target, '--config', config, '--templates', FIXTURES, '--requests', requests], { cwd: ROOT, encoding: 'utf8' });
     assert.equal(result.status, 1);
     assert.match(result.stderr, /^src\/pages\/privacy\.html: \$: uses \{\{supportEmail\}\}, but supportEmail is null/m);
     assert.match(result.stderr, /^src\/pages\/support\.html: \$: uses \{\{supportEmail\}\}, but supportEmail is null/m);
