@@ -1,0 +1,173 @@
+{
+  "format": "kitkeep-template",
+  "id": "car-travel-emergency-kit",
+  "version": 1,
+  "name": {
+    "en": "Car travel emergency kit",
+    "ru": "Автомобильный набор в дорогу",
+    "pl": "Awarijny zestaw do podróży samochodem",
+    "uk": "Автомобільний набір у дорогу"
+  },
+  "description": {
+    "en": "What to take with you on a road trip in case of an unexpected stop, in winter and summer.",
+    "ru": "Что нужно в дорогу, если произойдет непредвиденная остановка, зимой и летом",
+    "pl": "Co zabrać ze sobą w podróż samochodem na wypadek nieprzewidzianego zatrzymania, zimą i latem.",
+    "uk": "Що потрібно в дорогу, якщо відбудеться непередбачена зупинка, взимою і літом"
+  },
+  "items": [
+    {
+      "id": "water-bottles",
+      "importance": "essential",
+      "name": {
+        "en": "Water bottles",
+        "ru": "Бутылки с водой",
+        "pl": "Butelki z wodą",
+        "uk": "Пластики з водою"
+      },
+      "recommendation": {
+        "en": "2 per person",
+        "ru": "2 на каждого",
+        "pl": "2 na osobę",
+        "uk": "2 на кожну людину"
+      }
+    },
+    {
+      "id": "snacks",
+      "importance": "essential",
+      "name": {
+        "en": "Snacks",
+        "ru": "Легкая еда",
+        "pl": "Przekąski",
+        "uk": "Перекуси"
+      },
+      "recommendation": {
+        "en": "Enough for 24 hours",
+        "ru": "На 24 часа",
+        "pl": "Na 24 godziny",
+        "uk": "На 24 години"
+      }
+    },
+    {
+      "id": "first-aid-kit",
+      "importance": "essential",
+      "name": {
+        "en": "First aid kit",
+        "ru": "Аптечка",
+        "pl": "Apteczka pierwszej pomocy",
+        "uk": "Аптечка"
+      },
+      "recommendation": {
+        "en": "Standard kit",
+        "ru": "Стандартная",
+        "pl": "Standardowy zestaw",
+        "uk": "Стандартна"
+      }
+    },
+    {
+      "id": "blanket",
+      "importance": "essential",
+      "name": {
+        "en": "Blanket",
+        "ru": "Одеяло",
+        "pl": "Koc",
+        "uk": "Ковдра"
+      },
+      "recommendation": {
+        "en": "1 warm blanket",
+        "ru": "1 теплая одеяла",
+        "pl": "1 ciepły koc",
+        "uk": "1 тепла ковдра"
+      }
+    },
+    {
+      "id": "flashlight",
+      "importance": "essential",
+      "name": {
+        "en": "Flashlight",
+        "ru": "Фонарик",
+        "pl": "Latarka",
+        "uk": "Флішка"
+      },
+      "recommendation": {
+        "en": "1 with extra batteries",
+        "ru": "1 с запасными батареями",
+        "pl": "1 z dodatkowymi bateriami",
+        "uk": "1 з запасними батареями"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "optional",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Универсальный инструмент",
+        "pl": "Wielofunkcyjne narzędzie",
+        "uk": "Мультінструмент"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "importance": "optional",
+      "name": {
+        "en": "Tire pressure gauge",
+        "ru": "Датчик давления в шинах",
+        "pl": "Manometr ciśnienia w oponach",
+        "uk": "Датчик тиску в шинах"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "emergency-contacts",
+      "importance": "essential",
+      "name": {
+        "en": "Emergency contacts",
+        "ru": "Контакты для чрезвычайной ситуации",
+        "pl": "Kontakty w nagłych wypadkach",
+        "uk": "Контакти для надзвчайної ситуації"
+      },
+      "recommendation": {
+        "en": "List of phone numbers",
+        "ru": "Список номеров",
+        "pl": "Lista numerów telefonów",
+        "uk": "Список номерів"
+      }
+    },
+    {
+      "id": "map",
+      "importance": "optional",
+      "name": {
+        "en": "Map",
+        "ru": "Карта",
+        "pl": "Mapa",
+        "uk": "Мапа"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "warm-clothing",
+      "importance": "essential",
+      "name": {
+        "en": "Warm clothing",
+        "ru": "Теплая одежда",
+        "pl": "Ciepła odzież",
+        "uk": "Теплий одяг"
+      }
+    }
+  ]
+}
