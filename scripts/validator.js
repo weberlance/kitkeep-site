@@ -7,23 +7,28 @@ import { joinKey, readJson } from './json-reader.js';
 
 export const MAX_FILE_BYTES = 262144;
 
-const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const MAX_ID_LENGTH = 40;
-const MAX_VERSION = 2147483647;
-const MAX_ITEMS = 100;
-const REQUIRED_LANGUAGES = ['en', 'ru', 'pl', 'uk'];
+// Exported for test/schema.test.js, which keeps schema/template.schema.json in step with them.
+export const FORMAT = 'kitkeep-template';
+export const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+export const MAX_ID_LENGTH = 40;
+export const MAX_VERSION = 2147483647;
+export const MAX_ITEMS = 100;
+export const REQUIRED_LANGUAGES = ['en', 'ru', 'pl', 'uk'];
+export const IMPORTANCE = ['essential', 'optional'];
 
-const TEMPLATE_FIELDS = ['format', 'id', 'version', 'name', 'description', 'items', 'retired'];
-const ITEM_FIELDS = ['id', 'importance', 'name', 'recommendation', 'retired'];
+export const TEMPLATE_FIELDS = ['format', 'id', 'version', 'name', 'description', 'items', 'retired'];
+export const TEMPLATE_REQUIRED = ['format', 'id', 'version', 'name', 'description', 'items'];
+export const ITEM_FIELDS = ['id', 'importance', 'name', 'recommendation', 'retired'];
+export const ITEM_REQUIRED = ['id', 'importance', 'name'];
 
-const LIMITS = {
+export const LIMITS = {
   templateName: 60,
   description: 300,
   itemName: 80,
   recommendation: 200,
 };
 
-function isObject(value) {
+export function isObject(value) {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
@@ -126,7 +131,7 @@ function checkText(text, maxLength, path, problems) {
   }
 }
 
-function checkId(id, path, problems) {
+export function checkId(id, path, problems) {
   if (typeof id !== 'string') {
     if (id !== null) problems.push({ path, message: 'must be a string' });
     return;
@@ -145,7 +150,7 @@ function checkRetired(value, path, problems) {
   }
 }
 
-function checkFields(object, allowed, required, path, problems) {
+export function checkFields(object, allowed, required, path, problems) {
   for (const key of required) {
     if (!Object.hasOwn(object, key)) {
       problems.push({ path: joinKey(path, key), message: 'this required field is missing' });
@@ -178,7 +183,7 @@ function checkItem(item, path, seenIds, problems) {
     if (item !== null) problems.push({ path, message: 'must be an object' });
     return;
   }
-  checkFields(item, ITEM_FIELDS, ['id', 'importance', 'name'], path, problems);
+  checkFields(item, ITEM_FIELDS, ITEM_REQUIRED, path, problems);
   if (Object.hasOwn(item, 'id')) {
     const idPath = joinKey(path, 'id');
     checkId(item.id, idPath, problems);
@@ -188,7 +193,7 @@ function checkItem(item, path, seenIds, problems) {
     seenIds.add(item.id);
   }
   if (Object.hasOwn(item, 'importance') && item.importance !== null) {
-    if (item.importance !== 'essential' && item.importance !== 'optional') {
+    if (!IMPORTANCE.includes(item.importance)) {
       problems.push({ path: joinKey(path, 'importance'), message: 'must be "essential" or "optional"' });
     }
   }
@@ -242,10 +247,9 @@ export function validateTemplate(fileName, bytes) {
     return { problems, value };
   }
 
-  const required = ['format', 'id', 'version', 'name', 'description', 'items'];
-  checkFields(value, TEMPLATE_FIELDS, required, '', problems);
+  checkFields(value, TEMPLATE_FIELDS, TEMPLATE_REQUIRED, '', problems);
 
-  if (Object.hasOwn(value, 'format') && value.format !== null && value.format !== 'kitkeep-template') {
+  if (Object.hasOwn(value, 'format') && value.format !== null && value.format !== FORMAT) {
     problems.push({ path: 'format', message: 'must be exactly "kitkeep-template"' });
   }
   if (Object.hasOwn(value, 'id')) {

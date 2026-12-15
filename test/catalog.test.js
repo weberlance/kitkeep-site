@@ -31,9 +31,20 @@ describe('npm run build: the catalog', () => {
   let work;
   let source;
   let out;
+  let config;
+  let requests;
 
+  // The build reads its own configuration and requests.json here, never the
+  // repo's, so setting templateRequests in site.config.json can't change these tests.
+  function writeConfig(settings = {}) {
+    writeFileSync(config, JSON.stringify({ appStoreUrl: null, googlePlayUrl: null, supportEmail: 'help@example.com', ...settings }));
+  }
   function build(...args) {
-    return spawnSync(process.execPath, ['scripts/build.js', '--out', out, ...args], { cwd: ROOT, encoding: 'utf8' });
+    return spawnSync(
+      process.execPath,
+      ['scripts/build.js', '--out', out, '--config', config, '--requests', requests, ...args],
+      { cwd: ROOT, encoding: 'utf8' },
+    );
   }
   function buildFrom(...files) {
     for (const file of files) {
@@ -48,7 +59,11 @@ describe('npm run build: the catalog', () => {
     work = mkdtempSync(join(tmpdir(), 'kitkeep-build-'));
     source = join(work, 'source');
     out = join(work, 'out');
+    config = join(work, 'site.config.json');
+    requests = join(work, 'requests.json');
     mkdirSync(source);
+    writeConfig();
+    writeFileSync(requests, '{ "fulfilled": {} }\n');
   });
   afterEach(() => { rmSync(work, { recursive: true, force: true }); });
 
@@ -152,6 +167,85 @@ describe('npm run build: the catalog', () => {
     rmSync(join(source, 'old-kit.json'));
     buildFrom(template('new-kit'));
     assert.deepEqual(readdirSync(join(out, 'templates/v1')).sort(), ['catalog.json', 'new-kit.json']);
+  });
+
+  describe('the templateRequests field', () => {
+    const URL = 'https://kitkeep-requests.example.workers.dev/v1/template-requests';
+
+    it('is written last, as { url }, when site.config.json sets it', () => {
+      writeConfig({ templateRequests: URL });
+      const catalog = buildFrom(template('kit'));
+      assert.deepEqual(Object.keys(catalog), ['format', 'templates', 'templateRequests']);
+      assert.deepEqual(catalog.templateRequests, { url: URL });
+      assert.equal(catalog.templates.length, 1);
+    });
+
+    it('leaves the catalog unchanged when the field is absent or null', () => {
+      const without = build('--templates', SITE_FIXTURES);
+      assert.equal(without.status, 0, without.stderr);
+      const expected = readFileSync(join(ROOT, 'test/fixtures/site-catalog.expected.json'));
+      assert.deepEqual(readFileSync(join(out, 'templates/v1/catalog.json')), expected);
+
+      writeConfig({ templateRequests: null });
+      assert.equal(build('--templates', SITE_FIXTURES).status, 0);
+      assert.deepEqual(readFileSync(join(out, 'templates/v1/catalog.json')), expected);
+    });
+
+    for (const [label, value] of [
+      ['http', 'http://kitkeep-requests.example.workers.dev/v1/template-requests'],
+      ['a user name and password', 'https://user:pass@kitkeep-requests.example.workers.dev/'],
+      ['whitespace', 'https://kitkeep-requests.example.workers.dev/v1 /template-requests'],
+      ['more than 2048 characters', `https://kitkeep-requests.example.workers.dev/${'a'.repeat(2048)}`],
+      ['no host', 'https:///v1/template-requests'],
+      ['a number', 42],
+      ['an object', { url: URL }],
+    ]) {
+      it(`fails the build, writing nothing, for an address with ${label}`, () => {
+        writeConfig({ templateRequests: value });
+        const result = build('--templates', SITE_FIXTURES);
+        assert.equal(result.status, 1);
+        assert.match(result.stderr, /: templateRequests: must be an https:\/\/ URL/);
+        assert.equal(existsSync(out), false);
+      });
+    }
+  });
+
+  describe('requests.json', () => {
+    const REQUEST_ID = '0b7c4e2a-1d3f-4a5b-9c8d-7e6f5a4b3c2d';
+
+    it('is published byte for byte at templates/requests.json', () => {
+      const text = `{"fulfilled":{"${REQUEST_ID}":{"templateId":"winter-car","added":"2026-12-14"}}}`;
+      writeFileSync(requests, text);
+      const result = build('--templates', SITE_FIXTURES);
+      assert.equal(result.status, 0, result.stderr);
+      assert.deepEqual(readFileSync(join(out, 'templates/requests.json')), Buffer.from(text));
+    });
+
+    it('fails the build, writing nothing, when it is invalid', () => {
+      writeFileSync(requests, JSON.stringify({ fulfilled: { [REQUEST_ID]: { templateId: 'no-such-kit', added: '2026-12-14' } } }));
+      const result = build('--templates', SITE_FIXTURES);
+      assert.equal(result.status, 1);
+      assert.match(result.stderr, /requests\.json: fulfilled\.[^:]+\.templateId: names no template file/);
+      assert.equal(existsSync(out), false);
+    });
+
+    it('fails the build, writing nothing, when it is missing', () => {
+      rmSync(requests);
+      const result = build('--templates', SITE_FIXTURES);
+      assert.equal(result.status, 1);
+      assert.match(result.stderr, /requests\.json: \$: the file does not exist/);
+      assert.equal(existsSync(out), false);
+    });
+
+    it('reads templates/requests.json by default', () => {
+      const result = spawnSync(
+        process.execPath,
+        ['scripts/build.js', '--out', out, '--config', config],
+        { cwd: ROOT, encoding: 'utf8' },
+      );
+      assert.equal(result.status, 0, result.stderr);
+      assert.deepEqual(readFileSync(join(out, 'templates/requests.json')), readFileSync(join(ROOT, 'templates/requests.json')));
+    });
   });
 });
 

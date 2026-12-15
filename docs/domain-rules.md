@@ -24,6 +24,7 @@ The site's templates are extra kit templates that can be added without releasing
 ### 2.1 Addresses
 - **Base:** `https://weberlance.github.io/kitkeep-site/templates/v1/`. The app has this address built in, so after the app's first release it can't change.
 - **Files:** `catalog.json` and one `<id>.json` per template, both directly under the base.
+- **Request results:** `https://weberlance.github.io/kitkeep-site/templates/requests.json`, outside the format folders, so every app version reads the same file (2.8).
 - **HTTPS only.** A redirect is allowed only to another HTTPS address.
 - **Encoding:** UTF-8 JSON with no byte-order mark.
 - **Size:** at most 256 KB (262,144 bytes) per file **(app: to confirm)**, counted on the bytes of the file as stored, before any compression in transit. At about 2–2.5 KB per entry, the catalog reaches this limit at roughly 100 templates; going past that needs `v2/` (2.7).
@@ -47,6 +48,7 @@ The site's templates are extra kit templates that can be added without releasing
 - **Required fields of an entry:** `id`, `version`, `itemCount`, `name`, `description`.
 - **Entries:** one per published template that isn't retired, sorted by `id` in ascending code-point order, with no duplicate ids. An empty list is valid; the app shows "No templates yet". The order only keeps the file stable; the app sorts entries for display in its own way.
 - **Matching the files:** each entry's `version`, `name` and `description` equal those in the template's file, including any extra languages. `itemCount` is the number of items in it that aren't retired, so it's always at least 1.
+- **Request address (optional):** `"templateRequests": { "url": "https://…" }`, after `templates`, tells the app where to send a user's template request. It's set once as `templateRequests` in `site.config.json`, and the build writes it into every catalog it generates. The address is HTTPS, with no user name, password or whitespace, and at most 2048 characters; anything else fails the build, because the app would ignore it. Without the field the app hides "Request a template", so removing it turns requests off for every app version. Apps released before the feature ignore the field.
 
 ### 2.3 `<id>.json`
 ```json
@@ -160,6 +162,21 @@ These rules apply to every `name`, `description` and `recommendation`, in every 
 - **Retiring can't be undone.** A retired item or template stays retired. A retirement made by mistake is fixed by adding the item or template again under a new id.
 - **A full template:** if a template reaches 100 items, retired ones included, it's replaced by a successor template with a new id, and the old one is retired.
 
+### 2.8 `requests.json`
+Tells the app that a user's template request was fulfilled, so the app can say so the next time the user opens More templates.
+```json
+{
+  "fulfilled": {
+    "0b7c4e2a-1d3f-4a5b-9c8d-7e6f5a4b3c2d": { "templateId": "winter-car", "added": "2026-12-14", "kind": "new" },
+    "f1e2d3c4-b5a6-4978-8a9b-0c1d2e3f4a5b": { "templateId": "winter-car", "added": "2026-12-15", "kind": "existing" }
+  }
+}
+```
+- `fulfilled` is required: an object whose keys are request ids, the UUIDs the app sent with each request.
+- **Each entry:** `templateId` (required) names a template file in `templates/v1/`; `added` (required) is the date the entry was added, written `YYYY-MM-DD`; `kind` (optional) is `new` when a template was made for the request, or `existing` when a published template already covers it. A missing `kind` means `new`.
+- **Compatibility:** every app version reads this one file, so its format may only gain optional fields, never change or lose one. The size limit in 2.1 applies.
+- **Written by the template request system:** its script adds each entry at its sorted position by request id. Entries older than about 180 days may be removed by hand; the app forgets a pending request after 90 days.
+
 ## 3. Repository
 
 - **The repo:** public, `weberlance/kitkeep-site`, on a personal GitHub account. The address in 2.1 depends on the account name and the repo name, so neither may be renamed once the app has shipped.
@@ -179,6 +196,7 @@ These rules apply to every `name`, `description` and `recommendation`, in every 
   - no template file on `main` is missing from the pull request;
   - a template file whose parsed JSON differs from `main` has a higher `version`, and no `version` is lower than on `main`;
   - no item or template that is retired on `main` is un-retired;
+  - `templates/requests.json` exists and is valid: an object with only `fulfilled`, whose keys are request ids (UUIDs) and whose entries have only `templateId` (naming a file in `templates/v1/`), `added` (a `YYYY-MM-DD` date) and an optional `kind` (`new` or `existing`), within the size limit in 2.1;
   - the site builds, including the catalog.
 - **Licenses:** template content (`templates/`) is released under CC0; the site's code is under MIT. The app shows template texts without room for credits, and CC0 means nobody has to be credited.
 - **Contributions:** a pull request template:

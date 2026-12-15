@@ -3,7 +3,7 @@
 // machine can't change the result.
 
 import { spawnSync } from 'node:child_process';
-import { cpSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { devNull, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -23,6 +23,7 @@ const ENV = {
 export function createRepo() {
   const dir = mkdtempSync(join(tmpdir(), 'kitkeep-repo-'));
   const templates = join(dir, 'templates/v1');
+  const requests = join(dir, 'templates/requests.json');
 
   function git(...args) {
     const result = spawnSync('git', args, { cwd: dir, env: ENV, encoding: 'utf8' });
@@ -30,10 +31,13 @@ export function createRepo() {
     return result.stdout;
   }
   git('init', '-q', '-b', 'main');
+  mkdirSync(join(dir, 'templates'));
+  writeFileSync(requests, '{ "fulfilled": {} }\n');
 
   return {
     dir,
     templates,
+    requests,
     // Replaces templates/v1 with the files in `source`, or leaves it empty.
     setTemplates(source) {
       rmSync(templates, { recursive: true, force: true });

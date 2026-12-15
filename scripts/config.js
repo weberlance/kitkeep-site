@@ -10,6 +10,17 @@ function isHttpsUrl(value) {
   }
 }
 
+// The app accepts the request address only under these rules, and otherwise
+// hides "Request a template", so the build rejects what the app would ignore.
+const MAX_REQUEST_URL_LENGTH = 2048;
+
+function isRequestUrl(value) {
+  if (typeof value !== 'string' || value.length > MAX_REQUEST_URL_LENGTH || /\s/.test(value)) return false;
+  if (!/^https:\/\/[^/?#]/i.test(value) || !isHttpsUrl(value)) return false;
+  const url = new URL(value);
+  return url.username === '' && url.password === '';
+}
+
 // Returns { config, problems }, where problems is [{ file, path, message }].
 export function loadConfig(file) {
   let config;
@@ -20,13 +31,24 @@ export function loadConfig(file) {
   }
   const problems = [];
   const fields = ['appStoreUrl', 'googlePlayUrl', 'supportEmail'];
+  const optional = ['templateRequests'];
   for (const field of fields) {
     if (!Object.hasOwn(config, field)) {
       problems.push({ file, path: field, message: 'this required field is missing' });
     }
   }
   for (const field of Object.keys(config)) {
-    if (!fields.includes(field)) problems.push({ file, path: field, message: 'unknown field' });
+    if (!fields.includes(field) && !optional.includes(field)) {
+      problems.push({ file, path: field, message: 'unknown field' });
+    }
+  }
+  const requestUrl = config.templateRequests;
+  if (requestUrl !== null && requestUrl !== undefined && !isRequestUrl(requestUrl)) {
+    problems.push({
+      file,
+      path: 'templateRequests',
+      message: `must be an https:// URL with no user name, password or whitespace, at most ${MAX_REQUEST_URL_LENGTH} characters, or null`,
+    });
   }
   for (const field of ['appStoreUrl', 'googlePlayUrl']) {
     if (config[field] !== null && config[field] !== undefined && !isHttpsUrl(config[field])) {
