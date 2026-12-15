@@ -1,5 +1,6 @@
 {
   "appStoreUrl": null,
   "googlePlayUrl": null,
-  "supportEmail": "kitkeep.app@gmail.com"
+  "supportEmail": "kitkeep.app@gmail.com",
+  "templateRequests": "https://kitkeep-template-requests.weberlancer.workers.dev/v1/template-requests"
 }
