@@ -4,47 +4,63 @@
   "version": 1,
   "name": {
     "en": "Forest Cabin Emergency Kit",
-    "ru": "Форсайский аварийный комплект",
-    "pl": "Awarijny zestaw dla leśnej chałupy",
+    "ru": "Аварийный набор для лесной избушки",
+    "pl": "Zestaw awaryjny do leśnej chaty",
     "uk": "Аварійний комплект для лісової хатини"
   },
   "description": {
-    "en": "An emergency supply kit for a remote forest cabin, containing everything a person would need to survive there for two to three days.",
-    "ru": "Аварийный комплект для удалённой лесной избушки, содержащий всё, что нужно человеку для выживания там два-три дня.",
-    "pl": "Awarijny zestaw dla zdalnej leśnej chałupy, zawierający wszystko, czego potrzeba do przetrwania tam przez dwa do trzech dni.",
-    "uk": "Аварійний комплект для віддаленої лісової хатини, що містить все, що потрібно людині для виживання там два-три дні."
+    "en": "Basic supplies for 2-3 days in a remote forest cabin if the power goes out or roads become impassable. Adjust the kit for the season and the needs of everyone staying there.",
+    "ru": "Основные запасы на 2-3 дня в лесной избушке вдали от населённых пунктов на случай отключения электричества или перекрытия дорог. Учитывайте время года и потребности каждого, кто будет в избушке.",
+    "pl": "Podstawowe zapasy na 2-3 dni w leśnej chacie z dala od zabudowań na wypadek braku prądu lub nieprzejezdnych dróg. Dostosuj zestaw do pory roku i potrzeb wszystkich osób w chacie.",
+    "uk": "Основні запаси на 2-3 дні в лісовій хатині далеко від населених пунктів на випадок знеструмлення або перекриття доріг. Врахуйте пору року й потреби кожного, хто буде в хатині."
   },
   "items": [
     {
-      "id": "flashlight",
+      "id": "water-bottles",
       "importance": "essential",
       "name": {
-        "en": "Flashlight",
-        "ru": "Фонарик",
-        "pl": "Latarka",
-        "uk": "Ліхтарка"
+        "en": "Bottled drinking water",
+        "ru": "Питьевая вода в бутылках",
+        "pl": "Butelkowana woda pitna",
+        "uk": "Питна вода в пляшках"
       },
       "recommendation": {
-        "en": "1 with extra batteries",
-        "ru": "1 с запасными батареями",
-        "pl": "1 z dodatkowymi bateriami",
-        "uk": "1 з запасними батареями"
+        "en": "Store at least 4 L per person per day (12 L per person for 3 days)",
+        "ru": "Запасите не менее 4 л на человека в день (12 л на человека на 3 дня)",
+        "pl": "Przygotuj co najmniej 4 l na osobę dziennie (12 l na osobę na 3 dni)",
+        "uk": "Запасіть щонайменше 4 л на людину на добу (12 л на людину на 3 дні)"
       }
     },
     {
-      "id": "multi-tool",
+      "id": "non-perishable-food",
       "importance": "essential",
       "name": {
-        "en": "Multi-tool",
-        "ru": "Универсальный инструмент",
-        "pl": "Narzędzie uniwersalne",
-        "uk": "Багатофункціональний інструмент"
+        "en": "Non-perishable food",
+        "ru": "Продукты длительного хранения",
+        "pl": "Żywność o długim terminie przydatności do spożycia",
+        "uk": "Продукти тривалого зберігання"
       },
       "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "Pack 3 days of ready-to-eat food per person",
+        "ru": "Запас готовых к употреблению продуктов на 3 дня для каждого",
+        "pl": "Zapas żywności gotowej do spożycia na 3 dni dla każdej osoby",
+        "uk": "Запас готових до споживання продуктів на 3 дні для кожного"
+      }
+    },
+    {
+      "id": "personal-medications",
+      "importance": "essential",
+      "name": {
+        "en": "Personal medications",
+        "ru": "Лекарства, которые вы принимаете регулярно",
+        "pl": "Leki przyjmowane na stałe",
+        "uk": "Ліки, які ви приймаєте регулярно"
+      },
+      "recommendation": {
+        "en": "A 3-day supply of each person's regular medications, including prescriptions",
+        "ru": "Запас на 3 дня для каждого, включая рецептурные препараты",
+        "pl": "Zapas na 3 dni dla każdej osoby, w tym leki na receptę",
+        "uk": "Запас на 3 дні для кожного, зокрема ліки за рецептом"
       }
     },
     {
@@ -57,42 +73,42 @@
         "uk": "Аптечка першої допомоги"
       },
       "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "Check expiry dates and replace used supplies",
+        "ru": "Проверьте сроки годности и пополните запасы",
+        "pl": "Sprawdź daty ważności i uzupełnij braki",
+        "uk": "Перевірте терміни придатності й поповніть запаси"
       }
     },
     {
-      "id": "water-bottles",
+      "id": "flashlight",
       "importance": "essential",
       "name": {
-        "en": "Water bottles",
-        "ru": "Бутылки воды",
-        "pl": "Butelki z wodą",
-        "uk": "Бутельки води"
+        "en": "Flashlight",
+        "ru": "Фонарик",
+        "pl": "Latarka",
+        "uk": "Ліхтарик"
       },
       "recommendation": {
-        "en": "2 per person",
-        "ru": "2 на человека",
-        "pl": "2 na osobę",
-        "uk": "2 на людину"
+        "en": "1 per person with spare batteries",
+        "ru": "По одному на человека с запасными батарейками",
+        "pl": "Po jednej na osobę, z zapasowymi bateriami",
+        "uk": "По одному на людину із запасними батарейками"
       }
     },
     {
-      "id": "non-perishable-food",
+      "id": "warm-clothing",
       "importance": "essential",
       "name": {
-        "en": "Non-perishable food",
-        "ru": "Пища консервирующаяся",
-        "pl": "Jedzenie nie psujące się",
-        "uk": "Харчі, що не псується"
+        "en": "Warm clothing",
+        "ru": "Тёплая одежда",
+        "pl": "Ciepła odzież",
+        "uk": "Теплий одяг"
       },
       "recommendation": {
-        "en": "Enough for 2-3 days per person",
-        "ru": "Достаточно на 2-3 дня на человека",
-        "pl": "Wystarczająco na 2-3 dni na osobę",
-        "uk": "Достатньо на 2-3 дні на людину"
+        "en": "1 dry change per person, including socks",
+        "ru": "По комплекту сухой сменной одежды на человека, включая носки",
+        "pl": "Po jednym komplecie suchej odzieży na zmianę dla każdej osoby, w tym skarpety",
+        "uk": "По комплекту сухого змінного одягу на людину, включно зі шкарпетками"
       }
     },
     {
@@ -100,15 +116,9 @@
       "importance": "essential",
       "name": {
         "en": "Fire starter",
-        "ru": "Зажигалка для костра",
-        "pl": "Rozmączka do ognia",
-        "uk": "Запалювач для багаття"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "ru": "Средство для розжига",
+        "pl": "Rozpałka",
+        "uk": "Засіб для розпалювання"
       }
     },
     {
@@ -118,7 +128,55 @@
         "en": "Emergency blanket",
         "ru": "Спасательное одеяло",
         "pl": "Koc ratunkowy",
-        "uk": "Аварійна ковдра"
+        "uk": "Рятувальна термоковдра"
+      },
+      "recommendation": {
+        "en": "1 per person",
+        "ru": "По одному на человека",
+        "pl": "Po jednym na osobę",
+        "uk": "По одній на людину"
+      }
+    },
+    {
+      "id": "power-bank",
+      "importance": "essential",
+      "name": {
+        "en": "Power bank",
+        "ru": "Внешний аккумулятор",
+        "pl": "Powerbank",
+        "uk": "Павербанк"
+      },
+      "recommendation": {
+        "en": "Fully charge it and pack cables for your phones",
+        "ru": "Полностью зарядите аккумулятор и возьмите кабели для телефонов",
+        "pl": "Naładuj powerbank do pełna i spakuj kable do telefonów",
+        "uk": "Повністю зарядіть павербанк і візьміть кабелі для телефонів"
+      }
+    },
+    {
+      "id": "battery-radio",
+      "importance": "essential",
+      "name": {
+        "en": "Battery-powered radio",
+        "ru": "Радиоприёмник на батарейках",
+        "pl": "Radio na baterie",
+        "uk": "Радіоприймач на батарейках"
+      },
+      "recommendation": {
+        "en": "Pack a spare set of batteries",
+        "ru": "Возьмите запасной комплект батареек",
+        "pl": "Spakuj zapasowy komplet baterii",
+        "uk": "Візьміть запасний комплект батарейок"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "essential",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Мультитул",
+        "pl": "Narzędzie wielofunkcyjne",
+        "uk": "Мультитул"
       }
     },
     {
@@ -131,26 +189,20 @@
         "uk": "Свисток"
       },
       "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "1 per person",
+        "ru": "По одному на человека",
+        "pl": "Po jednym na osobę",
+        "uk": "По одному на людину"
       }
     },
     {
       "id": "map",
       "importance": "essential",
       "name": {
-        "en": "Map",
-        "ru": "Карта",
-        "pl": "Mapa",
-        "uk": "Карта"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "Paper map of the area",
+        "ru": "Бумажная карта местности",
+        "pl": "Papierowa mapa okolicy",
+        "uk": "Паперова карта місцевості"
       }
     },
     {
@@ -159,14 +211,8 @@
       "name": {
         "en": "Signal mirror",
         "ru": "Сигнальное зеркало",
-        "pl": "Lupa sygnałowa",
+        "pl": "Lusterko sygnalizacyjne",
         "uk": "Сигнальне дзеркало"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
       }
     },
     {
@@ -177,12 +223,6 @@
         "ru": "Компас",
         "pl": "Kompas",
         "uk": "Компас"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
       }
     },
     {
@@ -191,14 +231,8 @@
       "name": {
         "en": "Pocket knife",
         "ru": "Складной нож",
-        "pl": "Nóż służowy",
-        "uk": "Широкий ніж"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "pl": "Scyzoryk",
+        "uk": "Складаний ніж"
       }
     }
   ]
