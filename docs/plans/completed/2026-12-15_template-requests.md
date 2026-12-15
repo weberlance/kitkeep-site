@@ -39,4 +39,4 @@ The site's part of KitKeep's template requests: the rules the generation model f
 ### Task 3: Turn on the request address
 Needs the Worker deployed by Task 5 of the template request system plan.
 - [x] Set `templateRequests` in `site.config.json` to the address of the deployed Worker, which stays in `manual` mode. Released apps ignore the field, so nothing changes for users; the app plan's device checks can then run against the real site with a dev build. The address becomes public, so keep `manual` mode until `agent` is chosen deliberately.
-- [ ] Done when: all Validation Commands pass, the published site serves `templates/requests.json`, and its catalog has the `templateRequests` field.
+- [x] Done when: all Validation Commands pass, the published site serves `templates/requests.json`, and its catalog has the `templateRequests` field.
