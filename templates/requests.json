@@ -4,6 +4,11 @@
       "templateId": "car-travel-emergency-kit",
       "added": "2026-12-15",
       "kind": "new"
+    },
+    "9a55eec5-8bc7-4af4-8ebf-66dcd8bda072": {
+      "templateId": "car-travel-emergency-kit",
+      "added": "2026-12-15",
+      "kind": "existing"
     }
   }
 }
