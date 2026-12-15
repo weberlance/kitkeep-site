@@ -3,80 +3,100 @@
   "id": "car-travel-emergency-kit",
   "version": 1,
   "name": {
-    "en": "Car travel emergency kit",
-    "ru": "Автомобильный набор в дорогу",
-    "pl": "Awarijny zestaw do podróży samochodem",
-    "uk": "Автомобільний набір у дорогу"
+    "en": "Car Travel Emergency Kit",
+    "ru": "Аварийный набор для поездок на автомобиле",
+    "pl": "Zestaw awaryjny na podróż samochodem",
+    "uk": "Аварійний набір для подорожей автомобілем"
   },
   "description": {
-    "en": "What to take with you on a road trip in case of an unexpected stop, in winter and summer.",
-    "ru": "Что нужно в дорогу, если произойдет непредвиденная остановка, зимой и летом",
-    "pl": "Co zabrać ze sobą w podróż samochodem na wypadek nieprzewidzianego zatrzymania, zimą i latem.",
-    "uk": "Що потрібно в дорогу, якщо відбудеться непередбачена зупинка, взимою і літом"
+    "en": "Supplies to help you stay visible, call for help and wait up to 24 hours if your car breaks down. Choose seasonal extras for the weather along your route.",
+    "ru": "Набор на случай поломки автомобиля поможет оставаться на виду, вызвать помощь и провести в ожидании до суток. Подберите дополнительные вещи с учётом погоды по маршруту.",
+    "pl": "Zestaw na wypadek awarii samochodu pomoże zadbać o widoczność, wezwać pomoc i przetrwać do 24 godzin oczekiwania. Dobierz dodatkowe wyposażenie do pogody na trasie.",
+    "uk": "Набір на випадок поломки автомобіля допоможе залишатися помітними, викликати допомогу й чекати на неї до доби. Доберіть додаткові речі з огляду на погоду на маршруті."
   },
   "items": [
     {
-      "id": "water-bottles",
+      "id": "reflective-vest",
       "importance": "essential",
       "name": {
-        "en": "Water bottles",
-        "ru": "Бутылки с водой",
-        "pl": "Butelki z wodą",
-        "uk": "Пластики з водою"
+        "en": "Reflective safety vest",
+        "ru": "Светоотражающий жилет",
+        "pl": "Kamizelka odblaskowa",
+        "uk": "Світловідбивний жилет"
       },
       "recommendation": {
-        "en": "2 per person",
-        "ru": "2 на каждого",
-        "pl": "2 na osobę",
-        "uk": "2 на кожну людину"
+        "en": "Keep 1 per person within reach inside the cabin",
+        "ru": "По одному на человека, под рукой в салоне",
+        "pl": "Po jednej na osobę, pod ręką w kabinie samochodu",
+        "uk": "По одному на людину, під рукою в салоні"
       }
     },
     {
-      "id": "snacks",
+      "id": "warning-triangle",
       "importance": "essential",
       "name": {
-        "en": "Snacks",
-        "ru": "Легкая еда",
-        "pl": "Przekąski",
-        "uk": "Перекуси"
-      },
-      "recommendation": {
-        "en": "Enough for 24 hours",
-        "ru": "На 24 часа",
-        "pl": "Na 24 godziny",
-        "uk": "На 24 години"
+        "en": "Warning triangle",
+        "ru": "Знак аварийной остановки",
+        "pl": "Trójkąt ostrzegawczy",
+        "uk": "Знак аварійної зупинки"
       }
     },
     {
       "id": "first-aid-kit",
       "importance": "essential",
       "name": {
-        "en": "First aid kit",
-        "ru": "Аптечка",
-        "pl": "Apteczka pierwszej pomocy",
-        "uk": "Аптечка"
+        "en": "Vehicle first aid kit",
+        "ru": "Автомобильная аптечка",
+        "pl": "Apteczka samochodowa",
+        "uk": "Автомобільна аптечка"
       },
       "recommendation": {
-        "en": "Standard kit",
-        "ru": "Стандартная",
-        "pl": "Standardowy zestaw",
-        "uk": "Стандартна"
+        "en": "Check expiry dates and replace used supplies before departure",
+        "ru": "Перед поездкой проверьте сроки годности и пополните запасы",
+        "pl": "Przed wyjazdem sprawdź daty ważności i uzupełnij braki",
+        "uk": "Перед поїздкою перевірте терміни придатності й поповніть запаси"
       }
     },
     {
-      "id": "blanket",
+      "id": "emergency-contacts",
       "importance": "essential",
       "name": {
-        "en": "Blanket",
-        "ru": "Одеяло",
-        "pl": "Koc",
-        "uk": "Ковдра"
+        "en": "Printed emergency contact list",
+        "ru": "Распечатка экстренных номеров",
+        "pl": "Wydrukowana lista numerów alarmowych i kontaktowych",
+        "uk": "Друкований список екстрених контактів"
       },
       "recommendation": {
-        "en": "1 warm blanket",
-        "ru": "1 теплая одеяла",
-        "pl": "1 ciepły koc",
-        "uk": "1 тепла ковдра"
+        "en": "Include local emergency services, roadside assistance and a family member or friend",
+        "ru": "Укажите номера местных экстренных служб, техпомощи на дороге и кого-нибудь из близких",
+        "pl": "Uwzględnij numery lokalnych służb ratunkowych, pomocy drogowej i bliskiej osoby",
+        "uk": "Додайте номери місцевих екстрених служб, служби допомоги на дорозі та близької людини"
+      }
+    },
+    {
+      "id": "car-charger",
+      "importance": "essential",
+      "name": {
+        "en": "Car phone charger and cable",
+        "ru": "Автомобильное зарядное устройство для телефона с кабелем",
+        "pl": "Ładowarka samochodowa do telefonu z kablem",
+        "uk": "Автомобільний зарядний пристрій для телефона з кабелем"
+      }
+    },
+    {
+      "id": "power-bank",
+      "importance": "essential",
+      "name": {
+        "en": "Power bank",
+        "ru": "Внешний аккумулятор",
+        "pl": "Powerbank",
+        "uk": "Павербанк"
+      },
+      "recommendation": {
+        "en": "Fully charge it before the trip and check that the phone cable fits",
+        "ru": "Перед поездкой полностью зарядите аккумулятор и убедитесь, что кабель телефона подходит",
+        "pl": "Przed wyjazdem naładuj powerbank do pełna i sprawdź, czy pasuje do niego kabel telefonu",
+        "uk": "Перед поїздкою повністю зарядіть павербанк і перевірте, чи підходить кабель телефона"
       }
     },
     {
@@ -86,77 +106,77 @@
         "en": "Flashlight",
         "ru": "Фонарик",
         "pl": "Latarka",
-        "uk": "Флішка"
+        "uk": "Ліхтарик"
       },
       "recommendation": {
-        "en": "1 with extra batteries",
-        "ru": "1 с запасными батареями",
-        "pl": "1 z dodatkowymi bateriami",
-        "uk": "1 з запасними батареями"
+        "en": "Pack a spare set of batteries",
+        "ru": "Возьмите запасной комплект батареек",
+        "pl": "Spakuj zapasowy komplet baterii",
+        "uk": "Візьміть запасний комплект батарейок"
       }
     },
     {
-      "id": "multi-tool",
-      "importance": "optional",
-      "name": {
-        "en": "Multi-tool",
-        "ru": "Универсальный инструмент",
-        "pl": "Wielofunkcyjne narzędzie",
-        "uk": "Мультінструмент"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
-      }
-    },
-    {
-      "id": "tire-pressure-gauge",
-      "importance": "optional",
-      "name": {
-        "en": "Tire pressure gauge",
-        "ru": "Датчик давления в шинах",
-        "pl": "Manometr ciśnienia w oponach",
-        "uk": "Датчик тиску в шинах"
-      },
-      "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
-      }
-    },
-    {
-      "id": "emergency-contacts",
+      "id": "water-bottles",
       "importance": "essential",
       "name": {
-        "en": "Emergency contacts",
-        "ru": "Контакты для чрезвычайной ситуации",
-        "pl": "Kontakty w nagłych wypadkach",
-        "uk": "Контакти для надзвчайної ситуації"
+        "en": "Bottled drinking water",
+        "ru": "Питьевая вода в бутылках",
+        "pl": "Butelkowana woda pitna",
+        "uk": "Питна вода в пляшках"
       },
       "recommendation": {
-        "en": "List of phone numbers",
-        "ru": "Список номеров",
-        "pl": "Lista numerów telefonów",
-        "uk": "Список номерів"
+        "en": "Pack at least 4 L per person for 24 hours, plus extra in hot weather",
+        "ru": "Не менее 4 л на человека на сутки, в жару возьмите больше",
+        "pl": "Co najmniej 4 l na osobę na dobę, a w upały więcej",
+        "uk": "Щонайменше 4 л на людину на добу, у спеку візьміть більше"
       }
     },
     {
-      "id": "map",
-      "importance": "optional",
+      "id": "snacks",
+      "importance": "essential",
       "name": {
-        "en": "Map",
-        "ru": "Карта",
-        "pl": "Mapa",
-        "uk": "Мапа"
+        "en": "Shelf-stable snacks",
+        "ru": "Продукты для перекуса без холодильника",
+        "pl": "Przekąski niewymagające chłodzenia",
+        "uk": "Перекуси, які не потребують охолодження"
       },
       "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "Pack enough for 24 hours per person, such as crackers and dried fruit",
+        "ru": "Запас на сутки для каждого, например крекеры и сухофрукты",
+        "pl": "Zapas na dobę dla każdej osoby, np. krakersy i suszone owoce",
+        "uk": "Запас на добу для кожного, наприклад крекери й сухофрукти"
+      }
+    },
+    {
+      "id": "personal-medications",
+      "importance": "essential",
+      "name": {
+        "en": "Personal medications",
+        "ru": "Лекарства, которые вы принимаете регулярно",
+        "pl": "Leki przyjmowane na stałe",
+        "uk": "Ліки, які ви приймаєте регулярно"
+      },
+      "recommendation": {
+        "en": "Pack an extra day's supply for each person who takes regular medication",
+        "ru": "Для каждого, кто регулярно принимает лекарства, возьмите запас ещё на сутки",
+        "pl": "Dla każdej osoby przyjmującej leki na stałe zabierz zapas na dodatkową dobę",
+        "uk": "Для кожного, хто регулярно приймає ліки, візьміть запас ще на добу"
+      }
+    },
+    {
+      "id": "blanket",
+      "importance": "essential",
+      "name": {
+        "en": "Warm blanket",
+        "ru": "Тёплое одеяло",
+        "pl": "Ciepły koc",
+        "uk": "Тепла ковдра"
+      },
+      "recommendation": {
+        "en": "1 per person",
+        "ru": "По одному на человека",
+        "pl": "Po jednym na osobę",
+        "uk": "По одній на людину"
       }
     },
     {
@@ -164,9 +184,193 @@
       "importance": "essential",
       "name": {
         "en": "Warm clothing",
-        "ru": "Теплая одежда",
+        "ru": "Тёплая одежда",
         "pl": "Ciepła odzież",
         "uk": "Теплий одяг"
+      },
+      "recommendation": {
+        "en": "1 dry change per person, including socks",
+        "ru": "По комплекту сухой сменной одежды на человека, включая носки",
+        "pl": "Po jednym komplecie suchej odzieży na zmianę dla każdej osoby, w tym skarpety",
+        "uk": "По комплекту сухого змінного одягу на людину, зокрема шкарпетки"
+      }
+    },
+    {
+      "id": "spare-wheel-or-repair-kit",
+      "importance": "essential",
+      "name": {
+        "en": "Spare wheel or tire repair kit",
+        "ru": "Запасное колесо или комплект для ремонта шин",
+        "pl": "Koło zapasowe lub zestaw naprawczy do opon",
+        "uk": "Запасне колесо або комплект для ремонту шин"
+      },
+      "recommendation": {
+        "en": "Check the vehicle manual for the right option and any required tools",
+        "ru": "Сверьтесь с руководством к автомобилю, чтобы выбрать подходящий вариант и нужные инструменты",
+        "pl": "Sprawdź w instrukcji samochodu, które rozwiązanie jest odpowiednie i jakie narzędzia są potrzebne",
+        "uk": "Перевірте в інструкції до автомобіля, який варіант підходить і які інструменти потрібні"
+      }
+    },
+    {
+      "id": "map",
+      "importance": "optional",
+      "name": {
+        "en": "Paper road map",
+        "ru": "Бумажная карта автомобильных дорог",
+        "pl": "Papierowa mapa drogowa",
+        "uk": "Паперова карта автомобільних доріг"
+      },
+      "recommendation": {
+        "en": "Choose a map covering your route and possible detours",
+        "ru": "Выберите карту, на которой видны весь маршрут и возможные объезды",
+        "pl": "Wybierz mapę obejmującą całą trasę i możliwe objazdy",
+        "uk": "Виберіть карту, на якій видно весь маршрут і можливі об’їзди"
+      }
+    },
+    {
+      "id": "jumper-cables",
+      "importance": "optional",
+      "name": {
+        "en": "Jumper cables",
+        "ru": "Пусковые провода",
+        "pl": "Kable rozruchowe",
+        "uk": "Пускові дроти"
+      }
+    },
+    {
+      "id": "tire-inflator",
+      "importance": "optional",
+      "name": {
+        "en": "Portable tire inflator",
+        "ru": "Портативный автомобильный компрессор",
+        "pl": "Przenośny kompresor do opon",
+        "uk": "Портативний автомобільний компресор"
+      }
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "importance": "optional",
+      "name": {
+        "en": "Tire pressure gauge",
+        "ru": "Манометр для шин",
+        "pl": "Ciśnieniomierz do opon",
+        "uk": "Манометр для шин"
+      }
+    },
+    {
+      "id": "work-gloves",
+      "importance": "optional",
+      "name": {
+        "en": "Work gloves",
+        "ru": "Рабочие перчатки",
+        "pl": "Rękawice robocze",
+        "uk": "Робочі рукавички"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "optional",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Мультитул",
+        "pl": "Narzędzie wielofunkcyjne",
+        "uk": "Мультитул"
+      }
+    },
+    {
+      "id": "rain-poncho",
+      "importance": "optional",
+      "name": {
+        "en": "Rain poncho",
+        "ru": "Плащ-дождевик",
+        "pl": "Ponczo przeciwdeszczowe",
+        "uk": "Плащ-дощовик"
+      },
+      "recommendation": {
+        "en": "1 per person if rain is forecast",
+        "ru": "По одному на человека, если ожидается дождь",
+        "pl": "Po jednym na osobę, jeśli zapowiadany jest deszcz",
+        "uk": "По одному на людину, якщо очікується дощ"
+      }
+    },
+    {
+      "id": "ice-scraper",
+      "importance": "optional",
+      "name": {
+        "en": "Ice scraper and snow brush",
+        "ru": "Скребок для льда и щётка для снега",
+        "pl": "Skrobaczka do szyb i szczotka do śniegu",
+        "uk": "Скребок для льоду та щітка для снігу"
+      },
+      "recommendation": {
+        "en": "Pack when frost or snow is possible",
+        "ru": "Возьмите, если возможны заморозки или снег",
+        "pl": "Zabierz, jeśli możliwe są przymrozki lub opady śniegu",
+        "uk": "Візьміть, якщо можливі заморозки або сніг"
+      }
+    },
+    {
+      "id": "snow-shovel",
+      "importance": "optional",
+      "name": {
+        "en": "Compact snow shovel",
+        "ru": "Компактная лопата для снега",
+        "pl": "Mała łopata do śniegu",
+        "uk": "Компактна лопата для снігу"
+      },
+      "recommendation": {
+        "en": "Pack for routes where snow may accumulate",
+        "ru": "Возьмите, если на маршруте возможны снежные заносы",
+        "pl": "Zabierz, jeśli na trasie mogą wystąpić zaspy",
+        "uk": "Візьміть, якщо на маршруті можливі снігові замети"
+      }
+    },
+    {
+      "id": "winter-hat-and-gloves",
+      "importance": "optional",
+      "name": {
+        "en": "Warm hat and gloves",
+        "ru": "Тёплая шапка и перчатки",
+        "pl": "Ciepła czapka i rękawiczki",
+        "uk": "Тепла шапка та рукавички"
+      },
+      "recommendation": {
+        "en": "1 set per person in cold weather",
+        "ru": "В холодную погоду по комплекту на человека",
+        "pl": "W chłodne dni po jednym komplecie na osobę",
+        "uk": "У холодну погоду по комплекту на людину"
+      }
+    },
+    {
+      "id": "sunscreen",
+      "importance": "optional",
+      "name": {
+        "en": "Sunscreen",
+        "ru": "Солнцезащитный крем",
+        "pl": "Krem z filtrem przeciwsłonecznym",
+        "uk": "Сонцезахисний крем"
+      },
+      "recommendation": {
+        "en": "Pack for trips with a high UV index",
+        "ru": "Возьмите, если ожидается высокий УФ-индекс",
+        "pl": "Zabierz, jeśli prognozowany jest wysoki indeks UV",
+        "uk": "Візьміть, якщо очікується високий УФ-індекс"
+      }
+    },
+    {
+      "id": "sun-hat",
+      "importance": "optional",
+      "name": {
+        "en": "Sun hat",
+        "ru": "Головной убор от солнца",
+        "pl": "Kapelusz przeciwsłoneczny",
+        "uk": "Капелюх від сонця"
+      },
+      "recommendation": {
+        "en": "1 per person in sunny weather",
+        "ru": "В солнечную погоду по одному на человека",
+        "pl": "W słoneczne dni po jednym na osobę",
+        "uk": "У сонячну погоду по одному на людину"
       }
     }
   ]
