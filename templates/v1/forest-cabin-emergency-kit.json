@@ -1,0 +1,205 @@
+{
+  "format": "kitkeep-template",
+  "id": "forest-cabin-emergency-kit",
+  "version": 1,
+  "name": {
+    "en": "Forest Cabin Emergency Kit",
+    "ru": "Форсайский аварийный комплект",
+    "pl": "Awarijny zestaw dla leśnej chałupy",
+    "uk": "Аварійний комплект для лісової хатини"
+  },
+  "description": {
+    "en": "An emergency supply kit for a remote forest cabin, containing everything a person would need to survive there for two to three days.",
+    "ru": "Аварийный комплект для удалённой лесной избушки, содержащий всё, что нужно человеку для выживания там два-три дня.",
+    "pl": "Awarijny zestaw dla zdalnej leśnej chałupy, zawierający wszystko, czego potrzeba do przetrwania tam przez dwa do trzech dni.",
+    "uk": "Аварійний комплект для віддаленої лісової хатини, що містить все, що потрібно людині для виживання там два-три дні."
+  },
+  "items": [
+    {
+      "id": "flashlight",
+      "importance": "essential",
+      "name": {
+        "en": "Flashlight",
+        "ru": "Фонарик",
+        "pl": "Latarka",
+        "uk": "Ліхтарка"
+      },
+      "recommendation": {
+        "en": "1 with extra batteries",
+        "ru": "1 с запасными батареями",
+        "pl": "1 z dodatkowymi bateriami",
+        "uk": "1 з запасними батареями"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "essential",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Универсальный инструмент",
+        "pl": "Narzędzie uniwersalne",
+        "uk": "Багатофункціональний інструмент"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "first-aid-kit",
+      "importance": "essential",
+      "name": {
+        "en": "First aid kit",
+        "ru": "Аптечка",
+        "pl": "Apteczka pierwszej pomocy",
+        "uk": "Аптечка першої допомоги"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "water-bottles",
+      "importance": "essential",
+      "name": {
+        "en": "Water bottles",
+        "ru": "Бутылки воды",
+        "pl": "Butelki z wodą",
+        "uk": "Бутельки води"
+      },
+      "recommendation": {
+        "en": "2 per person",
+        "ru": "2 на человека",
+        "pl": "2 na osobę",
+        "uk": "2 на людину"
+      }
+    },
+    {
+      "id": "non-perishable-food",
+      "importance": "essential",
+      "name": {
+        "en": "Non-perishable food",
+        "ru": "Пища консервирующаяся",
+        "pl": "Jedzenie nie psujące się",
+        "uk": "Харчі, що не псується"
+      },
+      "recommendation": {
+        "en": "Enough for 2-3 days per person",
+        "ru": "Достаточно на 2-3 дня на человека",
+        "pl": "Wystarczająco na 2-3 dni na osobę",
+        "uk": "Достатньо на 2-3 дні на людину"
+      }
+    },
+    {
+      "id": "fire-starter",
+      "importance": "essential",
+      "name": {
+        "en": "Fire starter",
+        "ru": "Зажигалка для костра",
+        "pl": "Rozmączka do ognia",
+        "uk": "Запалювач для багаття"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "emergency-blanket",
+      "importance": "essential",
+      "name": {
+        "en": "Emergency blanket",
+        "ru": "Спасательное одеяло",
+        "pl": "Koc ratunkowy",
+        "uk": "Аварійна ковдра"
+      }
+    },
+    {
+      "id": "whistle",
+      "importance": "essential",
+      "name": {
+        "en": "Whistle",
+        "ru": "Свисток",
+        "pl": "Gwizdek",
+        "uk": "Свисток"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "map",
+      "importance": "essential",
+      "name": {
+        "en": "Map",
+        "ru": "Карта",
+        "pl": "Mapa",
+        "uk": "Карта"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "signal-mirror",
+      "importance": "optional",
+      "name": {
+        "en": "Signal mirror",
+        "ru": "Сигнальное зеркало",
+        "pl": "Lupa sygnałowa",
+        "uk": "Сигнальне дзеркало"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "compass",
+      "importance": "optional",
+      "name": {
+        "en": "Compass",
+        "ru": "Компас",
+        "pl": "Kompas",
+        "uk": "Компас"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "pocket-knife",
+      "importance": "optional",
+      "name": {
+        "en": "Pocket knife",
+        "ru": "Складной нож",
+        "pl": "Nóż służowy",
+        "uk": "Широкий ніж"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    }
+  ]
+}
