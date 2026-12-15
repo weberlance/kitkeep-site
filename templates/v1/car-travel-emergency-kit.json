@@ -27,7 +27,7 @@
       "recommendation": {
         "en": "Keep 1 per person within reach inside the cabin",
         "ru": "По одному на человека, под рукой в салоне",
-        "pl": "Po jednej na osobę, pod ręką w kabinie samochodu",
+        "pl": "Po jednej na osobę, pod ręką we wnętrzu samochodu",
         "uk": "По одному на людину, під рукою в салоні"
       }
     },
@@ -248,9 +248,25 @@
       "importance": "optional",
       "name": {
         "en": "Jumper cables",
-        "ru": "Пусковые провода",
+        "ru": "Провода для прикуривания",
         "pl": "Kable rozruchowe",
-        "uk": "Пускові дроти"
+        "uk": "Дроти для прикурювання"
+      }
+    },
+    {
+      "id": "tow-rope",
+      "importance": "optional",
+      "name": {
+        "en": "Tow rope",
+        "ru": "Буксировочный трос",
+        "pl": "Linka holownicza",
+        "uk": "Буксирувальний трос"
+      },
+      "recommendation": {
+        "en": "Rated for your car's weight",
+        "ru": "Рассчитанный на массу вашего автомобиля",
+        "pl": "Dopasowana do masy samochodu",
+        "uk": "Розрахований на масу вашого автомобіля"
       }
     },
     {
@@ -269,7 +285,7 @@
       "name": {
         "en": "Tire pressure gauge",
         "ru": "Манометр для шин",
-        "pl": "Ciśnieniomierz do opon",
+        "pl": "Manometr do opon",
         "uk": "Манометр для шин"
       }
     },
