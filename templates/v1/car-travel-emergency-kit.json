@@ -42,6 +42,22 @@
       }
     },
     {
+      "id": "fire-extinguisher",
+      "importance": "essential",
+      "name": {
+        "en": "Fire extinguisher",
+        "ru": "Огнетушитель",
+        "pl": "Gaśnica",
+        "uk": "Вогнегасник"
+      },
+      "recommendation": {
+        "en": "Secure it within reach and check the pressure gauge and expiry date regularly",
+        "ru": "Закрепите в доступном месте и регулярно проверяйте манометр и срок годности",
+        "pl": "Zamocuj ją w łatwo dostępnym miejscu i regularnie sprawdzaj wskaźnik ciśnienia oraz datę ważności",
+        "uk": "Закріпіть у доступному місці й регулярно перевіряйте манометр і термін придатності"
+      }
+    },
+    {
       "id": "first-aid-kit",
       "importance": "essential",
       "name": {
