@@ -1,3 +1,9 @@
 {
-  "fulfilled": {}
+  "fulfilled": {
+    "2f20b65e-35f7-4f82-a5fd-f0199d321f06": {
+      "templateId": "emergency-medicine-kit-adult",
+      "added": "2026-12-15",
+      "kind": "existing"
+    }
+  }
 }
