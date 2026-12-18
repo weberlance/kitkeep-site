@@ -112,6 +112,71 @@ describe('requests.json', () => {
     ]);
   });
 
+  describe('declined', () => {
+    const FULFILLED = { [ID_A]: { templateId: 'winter-car', added: '2026-12-14' } };
+
+    function withDeclined(declined) {
+      return JSON.stringify({ fulfilled: FULFILLED, declined }, null, 2);
+    }
+
+    it('accepts a file without declined', () => {
+      assert.deepEqual(check(file(FULFILLED)), []);
+    });
+
+    it('accepts an empty declined', () => {
+      assert.deepEqual(check(withDeclined({})), []);
+    });
+
+    it('accepts a valid entry', () => {
+      assert.deepEqual(check(withDeclined({ [ID_B]: { closed: '2026-12-17' } })), []);
+    });
+
+    it('rejects declined that is not an object', () => {
+      assert.deepEqual(messages(withDeclined([ID_B])), ['declined: must be an object of request ids']);
+    });
+
+    it('rejects a key that is not a request id', () => {
+      assert.deepEqual(messages(withDeclined({ 'not-a-uuid': { closed: '2026-12-17' } })), [
+        'declined.not-a-uuid: the key must be a request id (a UUID)',
+      ]);
+    });
+
+    it('rejects an entry that is not an object', () => {
+      assert.deepEqual(messages(withDeclined({ [ID_B]: '2026-12-17' })), [`declined.${ID_B}: must be an object`]);
+    });
+
+    it('requires closed', () => {
+      assert.deepEqual(messages(withDeclined({ [ID_B]: {} })), [`declined.${ID_B}.closed: this required field is missing`]);
+    });
+
+    for (const closed of ['2026-02-30', '2026-13-01', '2026-1-05', '2026-12-17T10:00:00Z', 20261217]) {
+      it(`rejects the date ${closed}`, () => {
+        assert.deepEqual(messages(withDeclined({ [ID_B]: { closed } })), [
+          `declined.${ID_B}.closed: must be a date written as YYYY-MM-DD`,
+        ]);
+      });
+    }
+
+    it('rejects an unknown field', () => {
+      assert.deepEqual(messages(withDeclined({ [ID_B]: { closed: '2026-12-17', reason: 'unsafe' } })), [
+        `declined.${ID_B}.reason: unknown field`,
+      ]);
+    });
+
+    it('rejects an id that is also in fulfilled', () => {
+      assert.deepEqual(messages(withDeclined({ [ID_A]: { closed: '2026-12-17' } })), [
+        `declined.${ID_A}: this request id is also in fulfilled`,
+      ]);
+    });
+
+    it('rejects an id that is also in fulfilled in another letter case', () => {
+      const upper = ID_A.toUpperCase();
+      assert.deepEqual(messages(withDeclined({ [upper]: { closed: '2026-12-17' } })), [
+        `declined.${upper}: this request id is also in fulfilled`,
+      ]);
+    });
+  });
+
   it('rejects a file over the size limit', () => {
     const text = `{ "fulfilled": {} }${' '.repeat(MAX_FILE_BYTES)}`;
     assert.deepEqual(messages(text), [`: the file is ${MAX_FILE_BYTES + 19} bytes, over the limit of ${MAX_FILE_BYTES}`]);
