@@ -20,8 +20,8 @@ Decisions for this plan:
 | IP address | The service that receives the request sees it. KitKeep doesn't store it |
 | Where the text goes | It is stored privately by a service provider and checked automatically by service providers, including an AI service, which may also draft a template from it |
 | Review | The developer reviews every template before it is published |
-| What is public | Not the text. A template made for a request is public. The site lists the random ID of each fulfilled request with its template and a date, and of each declined request with the date it was closed, for about 90 days |
-| How long it is kept | Requests are deleted about 12 months after they are closed |
+| What is public | Not the text. A template made for a request is public. The site lists the random ID of each fulfilled request with its template and a date, and of each declined request with the date it was closed, for a limited time: about 90 days for declined requests |
+| How long it is kept | Requests are deleted about 12 months after they are closed. Service providers may keep them for a limited time under their own terms |
 | On the phone | The name, ID and date of each sent request, in the app's database, so a phone backup may include them. A request is removed once its template is available in the app and the user was told, or after 90 days, the next time More templates is opened |
 | Results | While requests are waiting, opening More templates also downloads the public list of results from this site. No request ID or text is sent |
 | Support emails | If a user includes a request ID in an email, the developer can tell that the request is theirs |
@@ -33,11 +33,11 @@ Decisions for this plan:
 - `npm run build`
 
 ### Task 1: Confirm the facts
-- [ ] Manual: the developer confirms that every fact in the table is still right, including the terms of the service providers behind it.
-- [ ] Manual: the developer decides whether the policy also needs a legal basis and users' rights. The current policy covers neither. Get legal advice if unsure.
-- [ ] Manual: the developer confirms how a user asks for deletion: by emailing support with the request ID if they still have it, otherwise with the template's name and the approximate date.
-- [ ] Correct the table where an answer differs.
-- [ ] Done when: the developer has answered all three points and the table matches the answers.
+- [x] Manual: the developer confirms that every fact in the table is still right, including the terms of the service providers behind it. Confirmed 2026-12-18, with the two corrections below.
+- [x] Manual: the developer decides whether the policy also needs a legal basis and users' rights. The current policy covers neither. Get legal advice if unsure. Decided 2026-12-18: no section for either.
+- [x] Manual: the developer confirms how a user asks for deletion: by emailing support with the request ID if they still have it, otherwise with the template's name and the approximate date. Confirmed 2026-12-18.
+- [x] Correct the table where an answer differs. 2026-12-18: "What is public" now says "for a limited time: about 90 days for declined requests", because fulfilled entries are removed by hand after about 180 days; "How long it is kept" now adds that service providers may keep requests for a limited time under their own terms.
+- [x] Done when: the developer has answered all three points and the table matches the answers.
 
 ### Task 2: The policy and the support page
 - [ ] Add a "Template requests" section to `src/pages/privacy.html`, after "More templates". Draft, to be adjusted to the answers of Task 1:
