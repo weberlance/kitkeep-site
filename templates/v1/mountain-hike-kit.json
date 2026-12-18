@@ -1,0 +1,179 @@
+{
+  "format": "kitkeep-template",
+  "id": "mountain-hike-kit",
+  "version": 1,
+  "name": {
+    "en": "Mountain hike kit",
+    "ru": "Горный комплект для похода в горы",
+    "pl": "Zestaw na wycieczkę gorą górę",
+    "uk": "Гірський комплект для походів в гори"
+  },
+  "description": {
+    "en": "A set of gear for a one-day hike in the mountains. It should be designed to account for the possibility of having to spend the night in the mountains.",
+    "ru": "Набор вещей для однодневного похода в горы. Должен быть готов к возможности заночевания ночь в горах.",
+    "pl": "Zestaw sprzętu na jednodniową wycieczkę w gorą górę. Powinien być zaprojektowany z myślą o możliwości spędzenia nocy w gorąch.",
+    "uk": "Набір речей для одноденноі походи в гори. Він повинен бути готовий до можливості залишитися ніч в горах."
+  },
+  "items": [
+    {
+      "id": "water",
+      "importance": "essential",
+      "name": {
+        "en": "Water",
+        "ru": "Вода",
+        "pl": "Woda",
+        "uk": "Вода"
+      },
+      "recommendation": {
+        "en": "At least 2 liters",
+        "ru": "Не менее 2 литров",
+        "pl": "Co najmniej 2 litry",
+        "uk": "Принаймні 2 літри"
+      }
+    },
+    {
+      "id": "snacks",
+      "importance": "essential",
+      "name": {
+        "en": "Snacks",
+        "ru": "Лёгкая еда",
+        "pl": "Przekąski",
+        "uk": "Легка їжа"
+      },
+      "recommendation": {
+        "en": "High-energy snacks",
+        "ru": "Богатые батончики",
+        "pl": "Przekąski o wysokiej zawartości energii",
+        "uk": "Енергійні перекуси"
+      }
+    },
+    {
+      "id": "map",
+      "importance": "essential",
+      "name": {
+        "en": "Map",
+        "ru": "Карта",
+        "pl": "Mapa",
+        "uk": "Карта"
+      },
+      "recommendation": {
+        "en": "Map of the area",
+        "ru": "Карта района",
+        "pl": "Mapa obszaru",
+        "uk": "Карта району"
+      }
+    },
+    {
+      "id": "flashlight",
+      "importance": "essential",
+      "name": {
+        "en": "Flashlight",
+        "ru": "Фонарик",
+        "pl": "Latarka",
+        "uk": "Фонарик"
+      },
+      "recommendation": {
+        "en": "With extra batteries",
+        "ru": "С запасными батареями",
+        "pl": "Z dodatkowymi bateriami",
+        "uk": "З запасними батареями"
+      }
+    },
+    {
+      "id": "first-aid-kit",
+      "importance": "essential",
+      "name": {
+        "en": "First aid kit",
+        "ru": "Аптечка",
+        "pl": "Apteczka pierwszej pomocy",
+        "uk": "Аптечка першої допомоги"
+      },
+      "recommendation": {
+        "en": "Basic first aid kit",
+        "ru": "Базовая аптечка",
+        "pl": "Podstawowa apteczka pierwszej pomocy",
+        "uk": "Базова аптечка"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "optional",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Мультиинструмент",
+        "pl": "Multinarzędzie",
+        "uk": "Мультиінструмент"
+      },
+      "recommendation": {
+        "en": "Compact multi-tool",
+        "ru": "Компактный мультиинструмент",
+        "pl": "Kompaktowe multinarzędzie",
+        "uk": "Компактний мультиінструмент"
+      }
+    },
+    {
+      "id": "warm-clothing",
+      "importance": "essential",
+      "name": {
+        "en": "Warm clothing",
+        "ru": "Тёплая одежда",
+        "pl": "Ciepła odzież",
+        "uk": "Теплий одяг"
+      },
+      "recommendation": {
+        "en": "Layered clothing",
+        "ru": "Одежда в несколько слоёв",
+        "pl": "Odzież w warstwach",
+        "uk": "Одяг в кілька \\u0448арів"
+      }
+    },
+    {
+      "id": "rain-gear",
+      "importance": "optional",
+      "name": {
+        "en": "Rain gear",
+        "ru": "Дождество для дождя",
+        "pl": "Ubrania na deszcz",
+        "uk": "Доджовий одяг"
+      },
+      "recommendation": {
+        "en": "Waterproof rain gear",
+        "ru": "Водонепроникаемая одежда",
+        "pl": "Wodoodporna odzież na deszcz",
+        "uk": "Водонепроний одяг"
+      }
+    },
+    {
+      "id": "emergency-blanket",
+      "importance": "essential",
+      "name": {
+        "en": "Emergency blanket",
+        "ru": "Спасательное одеяло",
+        "pl": "Koc ratunkowy",
+        "uk": "Рятувальна ковдра"
+      },
+      "recommendation": {
+        "en": "Compact emergency blanket",
+        "ru": "Компактное спасательное одеяло",
+        "pl": "Kompaktowy koc ratunkowy",
+        "uk": "Компактна рятувальна ковдра"
+      }
+    },
+    {
+      "id": "whistle",
+      "importance": "optional",
+      "name": {
+        "en": "Whistle",
+        "ru": "Свистелька",
+        "pl": "Gwizdek",
+        "uk": "Свисток"
+      },
+      "recommendation": {
+        "en": "Loud whistle",
+        "ru": "Громкая свистелька",
+        "pl": "Głośny gwizdek",
+        "uk": "Гучний свисток"
+      }
+    }
+  ]
+}
