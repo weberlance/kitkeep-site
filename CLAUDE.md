@@ -9,6 +9,10 @@ The website of the KitKeep mobile app (GitHub Pages, `https://weberlance.github.
 - **Open questions:** `docs/open-questions.md`. If the rules and decisions are silent on something users would notice, don't invent behavior: add the question there and ask.
 - **Commands:** the `## Validation Commands` section of the active plan.
 
+## Public repo
+
+This repo and its history are public. Don't name or describe the services behind the template request system: no hosting, storage, screening or AI providers, models, regions, private repo names, workflows or internal settings. That applies to code, tests, docs, plans, commit messages, PRs and the privacy policy. Describe them by kind ("service providers", "an AI service"); the details belong in the request system's private repo. The exceptions are what the site needs to work: GitHub Pages, which hosts the site, and the request address in `site.config.json`.
+
 ## Plans
 
 - Plans live in `docs/plans/`. Every `.md` file directly in that folder is a plan still to be implemented. Finished plans are in `docs/plans/completed/` and are history only: don't work from them.
