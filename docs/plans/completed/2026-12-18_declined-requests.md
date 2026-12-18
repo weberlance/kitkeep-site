@@ -30,4 +30,4 @@ Decisions for this plan:
   - rejected: `declined` that isn't an object, a key that isn't a UUID, a missing `closed`, an impossible date such as `2026-02-30`, an unknown field, and an ID in both lists.
 - [x] Describe `declined` in `docs/domain-rules.md` 2.8: the format, the rule about both lists, the 90 days, and that released apps ignore the field.
 - [x] Privacy policy impact: the public file also lists the random IDs of declined requests and the dates they were closed. Confirmed on 2026-12-17; the policy text itself is updated by Task 2 of `docs/plans/privacy-policy-template-requests.md`.
-- [ ] Done when: all Validation Commands pass, the checks fail for each rejected case above, and the published site is built from a version that accepts `declined`.
+- [x] Done when: all Validation Commands pass, the checks fail for each rejected case above, and the published site is built from a version that accepts `declined`.

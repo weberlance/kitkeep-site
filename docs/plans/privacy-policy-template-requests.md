@@ -60,7 +60,7 @@ Decisions for this plan:
 - [x] Update `docs/domain-rules.md` section 5: a "Template requests" point with the facts above, without naming service providers, the "More templates" and "Backups" points, and the "Checked against the app" date.
 - [x] Extend the policy tests in `test/site.test.js`: the built policy mentions service providers, an AI service, declined requests, the 12 months and the 90 days. A check that no service is named doesn't belong here, because its list of names would be public.
 - [x] Manual: the developer reads the whole policy and approves its text. Approved 2026-12-18.
-- [ ] Done when: all Validation Commands pass, the developer has approved the text, and the published policy shows the new section and date.
+- [x] Done when: all Validation Commands pass, the developer has approved the text, and the published policy shows the new section and date.
 
 ### Task 3: Store forms and the app's own statements
 - [ ] Manual: update the Play Console **Data safety** form. Keep what is already declared, and add:
