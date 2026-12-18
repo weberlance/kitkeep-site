@@ -163,19 +163,24 @@ These rules apply to every `name`, `description` and `recommendation`, in every 
 - **A full template:** if a template reaches 100 items, retired ones included, it's replaced by a successor template with a new id, and the old one is retired.
 
 ### 2.8 `requests.json`
-Tells the app that a user's template request was fulfilled, so the app can say so the next time the user opens More templates.
+Tells the app that a user's template request was fulfilled or declined, so the app can say so the next time the user opens More templates.
 ```json
 {
   "fulfilled": {
     "0b7c4e2a-1d3f-4a5b-9c8d-7e6f5a4b3c2d": { "templateId": "winter-car", "added": "2026-12-14", "kind": "new" },
     "f1e2d3c4-b5a6-4978-8a9b-0c1d2e3f4a5b": { "templateId": "winter-car", "added": "2026-12-15", "kind": "existing" }
+  },
+  "declined": {
+    "3c9d1b7e-5a20-4f6c-8e41-92b7d0c6a513": { "closed": "2026-12-17" }
   }
 }
 ```
 - `fulfilled` is required: an object whose keys are request ids, the UUIDs the app sent with each request.
 - **Each entry:** `templateId` (required) names a template file in `templates/v1/`; `added` (required) is the date the entry was added, written `YYYY-MM-DD`; `kind` (optional) is `new` when a template was made for the request, or `existing` when a published template already covers it. A missing `kind` means `new`.
+- `declined` is optional: an object whose keys are request ids, for requests that were closed without a template. **Each entry** has exactly one field, `closed` (required), the date the request was closed, written `YYYY-MM-DD`. No reason is published. An app version that doesn't know the field ignores it, so it keeps showing such a request as waiting.
+- **One list per request:** a request id is in `fulfilled` or in `declined`, never in both. Ids are compared without regard to letter case.
 - **Compatibility:** every app version reads this one file, so its format may only gain optional fields, never change or lose one. The size limit in 2.1 applies.
-- **Written by the template request system:** its script adds each entry at its sorted position by request id. Entries older than about 180 days may be removed by hand; the app forgets a pending request after 90 days.
+- **Written by the template request system:** its script adds each entry at its sorted position by request id. Entries older than about 180 days may be removed by hand; the app forgets a pending request after 90 days. `declined` entries are removed by the same system once they are older than 90 days.
 
 ## 3. Repository
 
