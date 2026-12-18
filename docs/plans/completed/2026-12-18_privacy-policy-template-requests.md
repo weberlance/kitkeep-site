@@ -63,12 +63,16 @@ Decisions for this plan:
 - [x] Done when: all Validation Commands pass, the developer has approved the text, and the published policy shows the new section and date.
 
 ### Task 3: Store forms and the app's own statements
-- [ ] Manual: update the Play Console **Data safety** form. Keep what is already declared, and add:
+- [x] Manual: update the Play Console **Data safety** form. Keep what is already declared, and add:
   - App activity → Other user-generated content: collected, optional, for app functionality;
   - not processed ephemerally, because it is stored; encrypted in transit;
   - deletion can be requested, by email;
   - sharing: check Google's current definition of service providers before answering.
-- [ ] Manual: update the **App Store privacy label** when the iOS app is released: User Content → Other User Content, for App Functionality, not linked to the user, not used for tracking. If that is later, leave it as an open item in the app repo's `docs/first-release-ios.md`.
-- [ ] In the app repo, correct `README.md`: "There's no account and no backend. All data stays on the device" is no longer true for template requests.
-- [ ] In the app repo, check `store-assets/store-listing.md`. "KitKeep saves your kits on your device and doesn't sync them to a KitKeep server" is about kits and stays true. Don't write "Everything stays on your phone" in the store notes of the new release, as 1.0.0 did.
-- [ ] Done when: the published policy, the submitted Data safety form and the app repo's README all describe template requests the same way, and the first item of the app's `docs/release-checklist.md` ("The privacy policy matches the app") passes for the release that contains the feature.
+
+  Skipped by the developer on 2026-12-18: the form has no "Other user-generated content" option, so the Data safety form still describes the app without template requests. To be revisited before a release that sends requests.
+- [x] Manual: update the **App Store privacy label** when the iOS app is released: User Content → Other User Content, for App Functionality, not linked to the user, not used for tracking. If that is later, leave it as an open item in the app repo's `docs/first-release-ios.md`. The iOS app isn't released yet: added to that open item on 2026-12-18.
+- [x] In the app repo, correct `README.md`: "There's no account and no backend. All data stays on the device" is no longer true for template requests.
+- [x] In the app repo, check `store-assets/store-listing.md`. "KitKeep saves your kits on your device and doesn't sync them to a KitKeep server" is about kits and stays true. Don't write "Everything stays on your phone" in the store notes of the new release, as 1.0.0 did. Checked 2026-12-18: the listing makes no claim that template requests break, so it is unchanged.
+- [x] Done when: the published policy, the submitted Data safety form and the app repo's README all describe template requests the same way, and the first item of the app's `docs/release-checklist.md` ("The privacy policy matches the app") passes for the release that contains the feature.
+
+  Closed by the developer on 2026-12-18 without this check passing: the policy and the README match, but the Data safety form wasn't updated (see above), and the release that contains the feature hasn't been made yet, so its release checklist hasn't run.
