@@ -241,10 +241,10 @@ All paths are relative to the site's base address, `https://weberlance.github.io
 
 ## 5. Privacy policy
 
-The policy covers both the app and the site. It's in English, shows a "Last updated" date (the repo's history keeps earlier versions), and gives the support email address as the contact. It must be updated whenever the app's data handling changes. Checked against the app on 2026-11-04, it must say:
+The policy covers both the app and the site. It's in English, shows a "Last updated" date (the repo's history keeps earlier versions), and gives the support email address as the contact. It must be updated whenever the app's data handling changes. Checked against the app on 2026-12-18, it must say:
 - **Data:** no account, and KitKeep itself has no analytics. Apart from ML Kit's technical data on Android (see Camera), nothing leaves the phone without a user action. Kits are kept in a database inside the app, on the phone.
 - **Backups:**
-  - If iCloud Backup, a computer backup or Google backup is turned on, the backup may include KitKeep's data. The phone's operating system makes these backups; iCloud and Google backups are stored by Apple or Google under their terms, and a computer backup stays on the user's computer.
+  - If iCloud Backup, a computer backup or Google backup is turned on, the backup may include KitKeep's data: the kits and the template requests the user sent. The phone's operating system makes these backups; iCloud and Google backups are stored by Apple or Google under their terms, and a computer backup stays on the user's computer.
   - KitKeep never receives these backups and can't read them. The developer has no copy of anyone's kits.
   - The user controls backups in the phone's settings, for the whole phone or, on iPhone, just for KitKeep.
   - Restoring a backup isn't guaranteed to bring kits back. To move kits reliably, export them in Settings and import the file on the new phone, the same advice as on the support page.
@@ -252,7 +252,7 @@ The policy covers both the app and the site. It's in English, shows a "Last upda
 
   Draft text:
 
-  > **Backups.** Your kits are stored in a database inside the app, on your phone. If you use iCloud Backup, a computer backup, or Google backup, your phone's backup may include KitKeep's data. These backups are made by your phone's operating system. iCloud and Google backups are stored by Apple or Google under their terms; a computer backup stays on your computer. KitKeep never receives them and can't read them. You can turn backups off in your phone's settings (on iPhone, also just for KitKeep). Restoring a backup doesn't always bring kits back, so to move kits to a new phone, export them in Settings and import the file there. Uninstalling KitKeep deletes its data from your phone, but not from backups that were already made.
+  > **Backups.** Your kits are stored in a database inside the app, on your phone. If you use iCloud Backup, a computer backup, or Google backup, your phone's backup may include KitKeep's data: your kits and the template requests you sent. These backups are made by your phone's operating system. iCloud and Google backups are stored by Apple or Google under their terms; a computer backup stays on your computer. KitKeep never receives them and can't read them. You can turn backups off in your phone's settings (on iPhone, also just for KitKeep). Restoring a backup doesn't always bring kits back, so to move kits to a new phone, export them in Settings and import the file there. Uninstalling KitKeep deletes its data from your phone, but not from backups that were already made.
 - **Export files:** created and shared only by the user.
 - **Camera** (confirmed with the app on 2026-11-04):
   - The text is recognized on the phone on both platforms: Apple Vision on iPhone, and Google's ML Kit on Android, with its model inside the app (no download). The photo is never sent anywhere and is deleted as soon as it has been read, whatever the outcome.
@@ -266,7 +266,17 @@ The policy covers both the app and the site. It's in English, shows a "Last upda
   If the app project later proves, with a network check on a release build, that the metrics are turned off, the Android sentence and the exception in "Data" are removed.
 - **Notifications:** local, scheduled on the phone.
 - **Web search:** opens Google in the in-app browser with the item's name, so Google sees that search.
-- **More templates:** fetches files from GitHub Pages when More templates is opened, and when a template is opened there. GitHub sees the phone's IP address, which files were downloaded, and the standard details any app sends with a web request, such as the type of device software. The app sends no account, identifier or kit data.
+- **More templates:** fetches files from GitHub Pages when More templates is opened, and when a template is opened there. GitHub sees the phone's IP address, which files were downloaded, and the standard details any app sends with a web request, such as the type of device software. While a template request is waiting for an answer, opening More templates also downloads the public list of results, `templates/requests.json`; no request ID is sent with it. With these downloads, the app sends no account, identifier or kit data.
+- **Template requests** (checked with the developer on 2026-12-18). The policy describes the services behind requests only by kind ("service providers", "an AI service") and names none of them:
+  - **When:** only when the user taps Send in "Request a template".
+  - **What is sent:** the name and optional description the user typed, the app's language and version, and a random request ID. No account, email address or device identifier.
+  - **IP address:** the service that receives the request sees it; KitKeep doesn't store it.
+  - **Where the text goes:** it is stored privately by a service provider and checked automatically by service providers, including an AI service, which may also draft a template from it. The developer reviews every template before it is published.
+  - **What is public:** not the text. A template made for a request is public. `requests.json` lists the random ID of each fulfilled request with its template and a date, and of each declined request with the date it was closed, for a limited time: about 90 days for declined requests (2.8).
+  - **How long it is kept:** requests are deleted about 12 months after they are closed. Service providers may keep them for a limited time under their own terms.
+  - **Asking and deleting:** by emailing support with the request ID, or else the template's name and the approximate date. An email with a request ID shows the developer whose request it is.
+  - **On the phone:** the name, ID and date of each sent request, in the app's database, so a backup may include them. A request is forgotten once its template is available and the user was told, or after 90 days, the next time More templates is opened.
+  - **No legal-basis or users'-rights section** (decided 2026-12-18), and no mention of transfers outside the EU.
 - **The website:** no analytics and no cookies; GitHub Pages sees visitors' IP addresses.
 
 ## 6. Support contact

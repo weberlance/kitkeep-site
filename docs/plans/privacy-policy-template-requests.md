@@ -20,8 +20,8 @@ Decisions for this plan:
 | IP address | The service that receives the request sees it. KitKeep doesn't store it |
 | Where the text goes | It is stored privately by a service provider and checked automatically by service providers, including an AI service, which may also draft a template from it |
 | Review | The developer reviews every template before it is published |
-| What is public | Not the text. A template made for a request is public. The site lists the random ID of each fulfilled request with its template and a date, and of each declined request with the date it was closed, for about 90 days |
-| How long it is kept | Requests are deleted about 12 months after they are closed |
+| What is public | Not the text. A template made for a request is public. The site lists the random ID of each fulfilled request with its template and a date, and of each declined request with the date it was closed, for a limited time: about 90 days for declined requests |
+| How long it is kept | Requests are deleted about 12 months after they are closed. Service providers may keep them for a limited time under their own terms |
 | On the phone | The name, ID and date of each sent request, in the app's database, so a phone backup may include them. A request is removed once its template is available in the app and the user was told, or after 90 days, the next time More templates is opened |
 | Results | While requests are waiting, opening More templates also downloads the public list of results from this site. No request ID or text is sent |
 | Support emails | If a user includes a request ID in an email, the developer can tell that the request is theirs |
@@ -33,14 +33,14 @@ Decisions for this plan:
 - `npm run build`
 
 ### Task 1: Confirm the facts
-- [ ] Manual: the developer confirms that every fact in the table is still right, including the terms of the service providers behind it.
-- [ ] Manual: the developer decides whether the policy also needs a legal basis and users' rights. The current policy covers neither. Get legal advice if unsure.
-- [ ] Manual: the developer confirms how a user asks for deletion: by emailing support with the request ID if they still have it, otherwise with the template's name and the approximate date.
-- [ ] Correct the table where an answer differs.
-- [ ] Done when: the developer has answered all three points and the table matches the answers.
+- [x] Manual: the developer confirms that every fact in the table is still right, including the terms of the service providers behind it. Confirmed 2026-12-18, with the two corrections below.
+- [x] Manual: the developer decides whether the policy also needs a legal basis and users' rights. The current policy covers neither. Get legal advice if unsure. Decided 2026-12-18: no section for either.
+- [x] Manual: the developer confirms how a user asks for deletion: by emailing support with the request ID if they still have it, otherwise with the template's name and the approximate date. Confirmed 2026-12-18.
+- [x] Correct the table where an answer differs. 2026-12-18: "What is public" now says "for a limited time: about 90 days for declined requests", because fulfilled entries are removed by hand after about 180 days; "How long it is kept" now adds that service providers may keep requests for a limited time under their own terms.
+- [x] Done when: the developer has answered all three points and the table matches the answers.
 
 ### Task 2: The policy and the support page
-- [ ] Add a "Template requests" section to `src/pages/privacy.html`, after "More templates". Draft, to be adjusted to the answers of Task 1:
+- [x] Add a "Template requests" section to `src/pages/privacy.html`, after "More templates". Draft, to be adjusted to the answers of Task 1:
 
   > When you request a template, KitKeep sends the name and description you typed, the app's language and version, and a random request ID. It sends no account, email address or device identifier, so the request doesn't show who sent it. Please don't include personal details.
   >
@@ -51,15 +51,15 @@ Decisions for this plan:
   > Requests are deleted about 12 months after they are closed. To ask about a request, or to have it deleted earlier, email the address below with the request ID if you still have it, otherwise with the template's name and the approximate date you sent it. An email with a request ID shows the developer that the request is yours.
   >
   > Your phone remembers the requests you sent, so that KitKeep can show you what happened to them. It forgets a request once its template is available to you, or after 90 days, the next time you open More templates.
-- [ ] Add what Task 1 decided about legal basis and rights, if anything.
-- [ ] "More templates": say that while a request is waiting for an answer, opening it also downloads the public list of results, and that no request ID is sent. Make clear that "KitKeep sends no account, identifier or kit data" is about these downloads.
-- [ ] "Backups": say that the app's data in a backup can include the requests the user sent.
-- [ ] "Your data": check that "nothing leaves your phone unless you do something that sends it" still reads correctly next to the new section. It stays true.
-- [ ] Set "Last updated" to the day the change is published.
-- [ ] Add a question to `src/pages/support.html`, "What happens to a template I request?", with a short answer, how to ask about a request or have it deleted, and a link to the policy.
-- [ ] Update `docs/domain-rules.md` section 5: a "Template requests" point with the facts above, without naming service providers, the "More templates" and "Backups" points, and the "Checked against the app" date.
-- [ ] Extend the policy tests in `test/site.test.js`: the built policy mentions service providers, an AI service, declined requests, the 12 months and the 90 days. A check that no service is named doesn't belong here, because its list of names would be public.
-- [ ] Manual: the developer reads the whole policy and approves its text.
+- [x] Add what Task 1 decided about legal basis and rights, if anything.
+- [x] "More templates": say that while a request is waiting for an answer, opening it also downloads the public list of results, and that no request ID is sent. Make clear that "KitKeep sends no account, identifier or kit data" is about these downloads.
+- [x] "Backups": say that the app's data in a backup can include the requests the user sent.
+- [x] "Your data": check that "nothing leaves your phone unless you do something that sends it" still reads correctly next to the new section. It stays true.
+- [x] Set "Last updated" to the day the change is published. 18 December 2026, confirmed by the developer.
+- [x] Add a question to `src/pages/support.html`, "What happens to a template I request?", with a short answer, how to ask about a request or have it deleted, and a link to the policy.
+- [x] Update `docs/domain-rules.md` section 5: a "Template requests" point with the facts above, without naming service providers, the "More templates" and "Backups" points, and the "Checked against the app" date.
+- [x] Extend the policy tests in `test/site.test.js`: the built policy mentions service providers, an AI service, declined requests, the 12 months and the 90 days. A check that no service is named doesn't belong here, because its list of names would be public.
+- [x] Manual: the developer reads the whole policy and approves its text. Approved 2026-12-18.
 - [ ] Done when: all Validation Commands pass, the developer has approved the text, and the published policy shows the new section and date.
 
 ### Task 3: Store forms and the app's own statements

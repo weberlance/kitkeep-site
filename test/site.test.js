@@ -378,6 +378,25 @@ describe('the privacy and support pages', () => {
     }
   });
 
+  it('describes template requests after More templates, without naming the services behind them', () => {
+    const policy = text(page('privacy/index.html'));
+    const section = policy.slice(policy.indexOf('Template requests'), policy.indexOf('This website'));
+    assert.ok(policy.indexOf('More templates') < policy.indexOf('Template requests'));
+    for (const fact of ['service providers', 'an AI service', 'declined', 'about 12 months after they are closed', 'about 90 days', "Please don't include personal details"]) {
+      assert.ok(section.includes(fact), `the section says "${fact}"`);
+    }
+  });
+
+  it('says that More templates downloads the list of results without sending a request ID', () => {
+    assert.match(text(page('privacy/index.html')), /opening More templates also downloads the public list of results; no request ID is sent with it/);
+  });
+
+  it('answers what happens to a requested template on the support page', () => {
+    const support = page('support/index.html');
+    assert.match(text(support), /What happens to a template I request\? .*request ID.*approximate date/);
+    assert.ok(support.includes('href="/kitkeep-site/privacy/"'));
+  });
+
   it('shows a "Last updated" date on the policy', () => {
     assert.match(text(page('privacy/index.html')), /Last updated: \d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}/);
   });
