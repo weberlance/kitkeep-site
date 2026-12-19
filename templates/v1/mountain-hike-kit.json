@@ -1,0 +1,343 @@
+{
+  "format": "kitkeep-template",
+  "id": "mountain-hike-kit",
+  "version": 1,
+  "name": {
+    "en": "Mountain hike kit",
+    "ru": "Набор для похода в горы",
+    "pl": "Zestaw na wycieczkę w góry",
+    "uk": "Набір для походу в гори"
+  },
+  "description": {
+    "en": "Essential gear for a day hike in the mountains, including emergency supplies for an unexpected overnight stay.",
+    "ru": "Снаряжение для однодневного похода в горы, в том числе на случай незапланированной ночёвки.",
+    "pl": "Niezbędny sprzęt na jednodniową wycieczkę w góry i zapasy na wypadek nieplanowanego noclegu w terenie.",
+    "uk": "Спорядження для одноденного походу в гори, зокрема на випадок незапланованої ночівлі."
+  },
+  "items": [
+    {
+      "id": "water",
+      "importance": "essential",
+      "name": {
+        "en": "Water",
+        "ru": "Вода",
+        "pl": "Woda",
+        "uk": "Вода"
+      },
+      "recommendation": {
+        "en": "At least 2 L per person. Pack more for hot weather, long hikes or limited refill options",
+        "ru": "Не менее 2 л на человека. В жару, на длинных маршрутах или при нехватке источников воды возьмите больше",
+        "pl": "Co najmniej 2 l na osobę. Zabierz więcej w upały, na długie trasy lub gdy trudno uzupełnić zapas wody",
+        "uk": "Щонайменше 2 л на людину. У спеку, на довгих маршрутах або якщо важко поповнити запаси води, візьміть більше"
+      }
+    },
+    {
+      "id": "snacks",
+      "importance": "essential",
+      "name": {
+        "en": "Snacks",
+        "ru": "Перекусы",
+        "pl": "Przekąski",
+        "uk": "Перекуси"
+      },
+      "recommendation": {
+        "en": "Energy bars, nuts or dried fruit",
+        "ru": "Энергетические батончики, орехи или сухофрукты",
+        "pl": "Batony energetyczne, orzechy lub suszone owoce",
+        "uk": "Енергетичні батончики, горіхи або сухофрукти"
+      }
+    },
+    {
+      "id": "emergency-food",
+      "importance": "essential",
+      "name": {
+        "en": "Emergency food supply",
+        "ru": "Аварийный запас еды",
+        "pl": "Awaryjny zapas żywności",
+        "uk": "Аварійний запас їжі"
+      },
+      "recommendation": {
+        "en": "No-cook food for one extra day per person",
+        "ru": "На сутки на каждого участника похода. Выберите продукты, которые не нужно готовить",
+        "pl": "Zapas na dodatkowy dzień dla każdej osoby, bez konieczności gotowania",
+        "uk": "На додаткову добу для кожного учасника походу. Виберіть продукти, які не потрібно готувати"
+      }
+    },
+    {
+      "id": "map",
+      "importance": "essential",
+      "name": {
+        "en": "Map",
+        "ru": "Карта",
+        "pl": "Mapa",
+        "uk": "Карта"
+      },
+      "recommendation": {
+        "en": "Waterproof topographic map covering the entire route",
+        "ru": "Водостойкая топографическая карта, охватывающая весь маршрут",
+        "pl": "Wodoodporna mapa topograficzna obejmująca całą trasę",
+        "uk": "Водостійка топографічна карта, що охоплює весь маршрут"
+      }
+    },
+    {
+      "id": "compass",
+      "importance": "essential",
+      "name": {
+        "en": "Compass",
+        "ru": "Компас",
+        "pl": "Kompas",
+        "uk": "Компас"
+      }
+    },
+    {
+      "id": "mobile-phone",
+      "importance": "essential",
+      "name": {
+        "en": "Mobile phone",
+        "ru": "Мобильный телефон",
+        "pl": "Telefon komórkowy",
+        "uk": "Мобільний телефон"
+      },
+      "recommendation": {
+        "en": "Fully charge it and download offline maps before setting out",
+        "ru": "Перед выходом полностью зарядите телефон и скачайте офлайн-карты",
+        "pl": "Przed wyjściem naładuj telefon do pełna i pobierz mapy offline",
+        "uk": "Перед виходом повністю зарядіть телефон і завантажте офлайн-карти"
+      }
+    },
+    {
+      "id": "power-bank",
+      "importance": "essential",
+      "name": {
+        "en": "Power bank and charging cable",
+        "ru": "Внешний аккумулятор и кабель для зарядки",
+        "pl": "Powerbank i kabel do ładowania",
+        "uk": "Павербанк і кабель для заряджання"
+      },
+      "recommendation": {
+        "en": "Enough charge for at least one full phone recharge",
+        "ru": "Заряда должно хватить хотя бы на одну полную зарядку телефона",
+        "pl": "Zapas energii na co najmniej jedno pełne ładowanie telefonu",
+        "uk": "Заряду має вистачити щонайменше на одне повне заряджання телефону"
+      }
+    },
+    {
+      "id": "flashlight",
+      "importance": "essential",
+      "name": {
+        "en": "Flashlight",
+        "ru": "Фонарик",
+        "pl": "Latarka",
+        "uk": "Ліхтарик"
+      },
+      "recommendation": {
+        "en": "Prefer a headlamp with spare batteries",
+        "ru": "Лучше взять налобный фонарь и запасные батарейки",
+        "pl": "Najlepiej czołówka i zapasowe baterie",
+        "uk": "Найкраще взяти налобний ліхтар і запасні батарейки"
+      }
+    },
+    {
+      "id": "first-aid-kit",
+      "importance": "essential",
+      "name": {
+        "en": "First aid kit",
+        "ru": "Аптечка",
+        "pl": "Apteczka pierwszej pomocy",
+        "uk": "Аптечка першої допомоги"
+      },
+      "recommendation": {
+        "en": "Include sterile dressings, bandages and blister pads",
+        "ru": "Положите стерильные салфетки, бинты и пластыри от мозолей",
+        "pl": "Spakuj jałowe kompresy, bandaże i plastry na pęcherze",
+        "uk": "Покладіть стерильні серветки, бинти та пластирі від мозолів"
+      }
+    },
+    {
+      "id": "personal-medications",
+      "importance": "essential",
+      "name": {
+        "en": "Personal medications, if needed",
+        "ru": "Личные лекарства (при необходимости)",
+        "pl": "Własne leki (w razie potrzeby)",
+        "uk": "Особисті ліки (за потреби)"
+      },
+      "recommendation": {
+        "en": "Pack enough for the hike and an unexpected overnight stay",
+        "ru": "Возьмите запас на весь поход с учётом возможной ночёвки",
+        "pl": "Zabierz zapas na całą wycieczkę i ewentualny nocleg",
+        "uk": "Візьміть запас на весь похід з урахуванням можливої ночівлі"
+      }
+    },
+    {
+      "id": "warm-clothing",
+      "importance": "essential",
+      "name": {
+        "en": "Warm clothing",
+        "ru": "Тёплая одежда",
+        "pl": "Ciepła odzież",
+        "uk": "Теплий одяг"
+      },
+      "recommendation": {
+        "en": "Extra insulating layer, warm hat and gloves",
+        "ru": "Дополнительный утепляющий слой, тёплая шапка и перчатки",
+        "pl": "Dodatkowa warstwa ocieplająca, ciepła czapka i rękawiczki",
+        "uk": "Додатковий шар теплого одягу, тепла шапка та рукавички"
+      }
+    },
+    {
+      "id": "rain-gear",
+      "importance": "essential",
+      "name": {
+        "en": "Rain gear",
+        "ru": "Дождевик",
+        "pl": "Odzież przeciwdeszczowa",
+        "uk": "Дощовик"
+      },
+      "recommendation": {
+        "en": "Waterproof jacket with a hood or a rain poncho",
+        "ru": "Непромокаемая куртка с капюшоном или пончо от дождя",
+        "pl": "Nieprzemakalna kurtka z kapturem lub ponczo przeciwdeszczowe",
+        "uk": "Водонепроникна куртка з капюшоном або пончо від дощу"
+      }
+    },
+    {
+      "id": "emergency-blanket",
+      "importance": "essential",
+      "name": {
+        "en": "Emergency blanket",
+        "ru": "Спасательное одеяло",
+        "pl": "Koc ratunkowy",
+        "uk": "Рятувальна ковдра"
+      },
+      "recommendation": {
+        "en": "1 per person",
+        "ru": "По 1 на человека",
+        "pl": "1 na osobę",
+        "uk": "По 1 на людину"
+      }
+    },
+    {
+      "id": "whistle",
+      "importance": "essential",
+      "name": {
+        "en": "Whistle",
+        "ru": "Свисток",
+        "pl": "Gwizdek",
+        "uk": "Свисток"
+      },
+      "recommendation": {
+        "en": "1 per person, kept within easy reach",
+        "ru": "По 1 на человека. Держите под рукой",
+        "pl": "1 na osobę. Trzymaj go pod ręką",
+        "uk": "По 1 на людину. Тримайте під рукою"
+      }
+    },
+    {
+      "id": "sun-protection",
+      "importance": "essential",
+      "name": {
+        "en": "Sun protection",
+        "ru": "Средства защиты от солнца",
+        "pl": "Ochrona przed słońcem",
+        "uk": "Засоби захисту від сонця"
+      },
+      "recommendation": {
+        "en": "Sunscreen, sunglasses and a brimmed hat",
+        "ru": "Солнцезащитный крем, солнцезащитные очки и шляпа с полями",
+        "pl": "Krem z filtrem UV, okulary przeciwsłoneczne i kapelusz z rondem",
+        "uk": "Сонцезахисний крем, сонцезахисні окуляри та капелюх із крисами"
+      }
+    },
+    {
+      "id": "emergency-shelter",
+      "importance": "optional",
+      "name": {
+        "en": "Emergency shelter",
+        "ru": "Аварийное укрытие",
+        "pl": "Schronienie awaryjne",
+        "uk": "Аварійне укриття"
+      },
+      "recommendation": {
+        "en": "One emergency bivvy bag per person or a shelter that fits the whole group",
+        "ru": "По одному бивачному мешку на человека или укрытие на всю группу",
+        "pl": "Po jednym worku biwakowym na osobę lub schronienie dla całej grupy",
+        "uk": "По одному бівуачному мішку на людину або укриття для всієї групи"
+      }
+    },
+    {
+      "id": "fire-starter",
+      "importance": "optional",
+      "name": {
+        "en": "Lighter or matches",
+        "ru": "Зажигалка или спички",
+        "pl": "Zapalniczka lub zapałki",
+        "uk": "Запальничка або сірники"
+      },
+      "recommendation": {
+        "en": "Waterproof matches or a lighter, packed in a waterproof bag",
+        "ru": "Влагостойкие спички или зажигалка в непромокаемом пакете",
+        "pl": "Zapałki sztormowe lub zapalniczka w wodoodpornym worku",
+        "uk": "Вологостійкі сірники або запальничка у водонепроникному пакеті"
+      }
+    },
+    {
+      "id": "water-treatment",
+      "importance": "optional",
+      "name": {
+        "en": "Water treatment supplies",
+        "ru": "Средства для очистки воды",
+        "pl": "Środki do uzdatniania wody",
+        "uk": "Засоби для очищення води"
+      },
+      "recommendation": {
+        "en": "A portable filter or purification tablets suited to local water sources",
+        "ru": "Походный фильтр или таблетки для обеззараживания воды с учётом местных источников",
+        "pl": "Filtr turystyczny lub tabletki do uzdatniania wody dobrane do lokalnych źródeł wody",
+        "uk": "Похідний фільтр або таблетки для знезараження води з урахуванням місцевих джерел"
+      }
+    },
+    {
+      "id": "spare-socks",
+      "importance": "optional",
+      "name": {
+        "en": "Spare socks",
+        "ru": "Запасные носки",
+        "pl": "Zapasowe skarpety",
+        "uk": "Запасні шкарпетки"
+      },
+      "recommendation": {
+        "en": "1 pair per person in a waterproof bag",
+        "ru": "По 1 паре на человека в непромокаемом пакете",
+        "pl": "Po 1 parze na osobę w wodoodpornym worku",
+        "uk": "По 1 парі на людину у водонепроникному пакеті"
+      }
+    },
+    {
+      "id": "multi-tool",
+      "importance": "optional",
+      "name": {
+        "en": "Multi-tool",
+        "ru": "Мультитул",
+        "pl": "Multitool",
+        "uk": "Мультитул"
+      },
+      "recommendation": {
+        "en": "Compact model with pliers and scissors",
+        "ru": "Компактная модель с пассатижами и ножницами",
+        "pl": "Kompaktowy model z kombinerkami i nożyczkami",
+        "uk": "Компактна модель із плоскогубцями та ножицями"
+      }
+    },
+    {
+      "id": "repair-tape",
+      "importance": "optional",
+      "name": {
+        "en": "Gear repair tape",
+        "ru": "Клейкая лента для ремонта снаряжения",
+        "pl": "Taśma do naprawy sprzętu",
+        "uk": "Клейка стрічка для ремонту спорядження"
+      }
+    }
+  ]
+}
