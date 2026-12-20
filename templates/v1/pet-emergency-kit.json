@@ -1,0 +1,77 @@
+{
+  "format": "kitkeep-template",
+  "id": "pet-emergency-kit",
+  "version": 1,
+  "name": {
+    "en": "Pet emergency kit",
+    "ru": "Аварийный набор для питомцев",
+    "pl": "Awaryjny zestaw dla zwierząt",
+    "uk": "Аварійний набір для домашніх тварин"
+  },
+  "description": {
+    "en": "A kit with essentials for pets in an emergency: food, water, a leash, and vet records.",
+    "ru": "Набор с важными вещами для питомцев в чрезвычайной ситуации: еда, вода, поводок и ветеринарные карточки.",
+    "pl": "Zestaw z niezbędnikami dla zwierząt w nagłych wypadkach: jedzenie, woda, smycz i dokumenty weterynaryjne.",
+    "uk": "Набір з необхідними речами для домашніх тварин у надзвичайній ситуації: корм, вода, поводок і ветеринарні картки."
+  },
+  "items": [
+    {
+      "id": "pet-food",
+      "importance": "essential",
+      "name": {
+        "en": "Pet food",
+        "ru": "Корм для питомцев",
+        "pl": "Karma dla zwierząt",
+        "uk": "Корм для домашніх тварин"
+      },
+      "recommendation": {
+        "en": "3 days' supply",
+        "ru": "запас на 3 дня",
+        "pl": "Zapaś na 3 dni",
+        "uk": "запас на 3 дні"
+      }
+    },
+    {
+      "id": "water",
+      "importance": "essential",
+      "name": {
+        "en": "Water",
+        "ru": "Вода",
+        "pl": "Woda",
+        "uk": "Вода"
+      },
+      "recommendation": {
+        "en": "3 days' supply",
+        "ru": "запас на 3 дня",
+        "pl": "Zapaś na 3 dni",
+        "uk": "запас на 3 дні"
+      }
+    },
+    {
+      "id": "leash",
+      "importance": "essential",
+      "name": {
+        "en": "Leash",
+        "ru": "Поводок",
+        "pl": "Smycz",
+        "uk": "Поводок"
+      },
+      "recommendation": {
+        "en": "1",
+        "ru": "1",
+        "pl": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "id": "vet-records",
+      "importance": "essential",
+      "name": {
+        "en": "Vet records",
+        "ru": "Ветеринарные карточки",
+        "pl": "Dokumenty weterynaryjne",
+        "uk": "Ветеринарні картки"
+      }
+    }
+  ]
+}
