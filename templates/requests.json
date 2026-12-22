@@ -14,6 +14,11 @@
       "templateId": "car-travel-emergency-kit",
       "added": "2026-12-15",
       "kind": "existing"
+    },
+    "c072adeb-0917-4980-935d-ee6cb1067a5e": {
+      "templateId": "pet-emergency-kit",
+      "added": "2026-12-20",
+      "kind": "new"
     }
   },
   "declined": {
