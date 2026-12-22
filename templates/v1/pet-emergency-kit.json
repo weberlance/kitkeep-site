@@ -5,72 +5,186 @@
   "name": {
     "en": "Pet emergency kit",
     "ru": "Аварийный набор для питомцев",
-    "pl": "Awaryjny zestaw dla zwierząt",
+    "pl": "Zestaw awaryjny dla zwierząt domowych",
     "uk": "Аварійний набір для домашніх тварин"
   },
   "description": {
-    "en": "A kit with essentials for pets in an emergency: food, water, a leash, and vet records.",
-    "ru": "Набор с важными вещами для питомцев в чрезвычайной ситуации: еда, вода, поводок и ветеринарные карточки.",
-    "pl": "Zestaw z niezbędnikami dla zwierząt w nagłych wypadkach: jedzenie, woda, smycz i dokumenty weterynaryjne.",
-    "uk": "Набір з необхідними речами для домашніх тварин у надзвичайній ситуації: корм, вода, поводок і ветеринарні картки."
+    "en": "Essentials for the first 3 days away from home if you need to evacuate with a pet. Choose transport and hygiene supplies that suit each pet.",
+    "ru": "Набор для эвакуации с питомцем и ухода за ним в первые 3 дня. Подберите средства для перевозки и гигиены с учётом потребностей каждого питомца.",
+    "pl": "Zestaw na czas ewakuacji ze zwierzęciem i na pierwsze 3 dni poza domem. Przy wyborze transportera i środków higienicznych uwzględnij potrzeby każdego zwierzęcia.",
+    "uk": "Набір для евакуації з домашньою твариною та догляду за нею в перші 3 дні. Доберіть засоби для перевезення та гігієни відповідно до потреб кожної тварини."
   },
   "items": [
     {
-      "id": "pet-food",
+      "id": "carrier",
       "importance": "essential",
       "name": {
-        "en": "Pet food",
-        "ru": "Корм для питомцев",
-        "pl": "Karma dla zwierząt",
-        "uk": "Корм для домашніх тварин"
+        "en": "Secure pet carrier or travel crate",
+        "ru": "Надёжная переноска или транспортировочная клетка",
+        "pl": "Solidny transporter lub klatka transportowa",
+        "uk": "Надійна переноска або клітка для перевезення"
       },
       "recommendation": {
-        "en": "3 days' supply",
-        "ru": "запас на 3 дня",
-        "pl": "Zapaś na 3 dni",
-        "uk": "запас на 3 дні"
-      }
-    },
-    {
-      "id": "water",
-      "importance": "essential",
-      "name": {
-        "en": "Water",
-        "ru": "Вода",
-        "pl": "Woda",
-        "uk": "Вода"
-      },
-      "recommendation": {
-        "en": "3 days' supply",
-        "ru": "запас на 3 дня",
-        "pl": "Zapaś na 3 dni",
-        "uk": "запас на 3 дні"
+        "en": "1 per pet, with room to stand, turn around and lie down",
+        "ru": "По одной на питомца, чтобы он мог встать, развернуться и лечь",
+        "pl": "Każde zwierzę powinno mieć osobne miejsce, w którym może wstać, obrócić się i położyć",
+        "uk": "По одній на тварину, щоб вона могла встати, розвернутися й лягти"
       }
     },
     {
       "id": "leash",
       "importance": "essential",
       "name": {
-        "en": "Leash",
-        "ru": "Поводок",
-        "pl": "Smycz",
-        "uk": "Поводок"
+        "en": "Leash and fitted harness or collar",
+        "ru": "Поводок и шлейка или ошейник по размеру",
+        "pl": "Smycz i dopasowane szelki lub obroża",
+        "uk": "Повідець і шлея або нашийник за розміром"
       },
       "recommendation": {
-        "en": "1",
-        "ru": "1",
-        "pl": "1",
-        "uk": "1"
+        "en": "1 set per pet that walks on a leash",
+        "ru": "По комплекту на каждого питомца, которого выгуливают на поводке",
+        "pl": "Po jednym komplecie dla każdego zwierzęcia, które chodzi na smyczy",
+        "uk": "По комплекту на кожну тварину, яку вигулюють на повідці"
+      }
+    },
+    {
+      "id": "id-tag",
+      "importance": "essential",
+      "name": {
+        "en": "ID tag with your phone number",
+        "ru": "Адресник с вашим номером телефона",
+        "pl": "Adresówka z twoim numerem telefonu",
+        "uk": "Адресник із вашим номером телефону"
+      },
+      "recommendation": {
+        "en": "Attach to the carrier and, if worn, the collar or harness",
+        "ru": "Закрепите на переноске, а также на ошейнике или шлейке, если питомец их носит",
+        "pl": "Przypnij do transportera, a jeśli zwierzę nosi obrożę lub szelki, także do nich",
+        "uk": "Прикріпіть до переноски, а також до нашийника чи шлеї, якщо тварина їх носить"
+      }
+    },
+    {
+      "id": "water",
+      "importance": "essential",
+      "name": {
+        "en": "Drinking water",
+        "ru": "Питьевая вода",
+        "pl": "Woda pitna",
+        "uk": "Питна вода"
+      },
+      "recommendation": {
+        "en": "At least 3 days' supply per pet",
+        "ru": "Запас минимум на 3 дня для каждого питомца",
+        "pl": "Zapas na co najmniej 3 dni dla każdego zwierzęcia",
+        "uk": "Запас щонайменше на 3 дні для кожної тварини"
+      }
+    },
+    {
+      "id": "pet-food",
+      "importance": "essential",
+      "name": {
+        "en": "Your pet's usual food",
+        "ru": "Привычный корм питомца",
+        "pl": "Karma, którą zwierzę je na co dzień",
+        "uk": "Звичний корм для тварини"
+      },
+      "recommendation": {
+        "en": "At least 3 days' supply per pet in sealed containers",
+        "ru": "Запас минимум на 3 дня для каждого питомца в герметичной упаковке",
+        "pl": "Zapas na co najmniej 3 dni dla każdego zwierzęcia w szczelnych opakowaniach",
+        "uk": "Запас щонайменше на 3 дні для кожної тварини в герметичній упаковці"
+      }
+    },
+    {
+      "id": "bowls",
+      "importance": "essential",
+      "name": {
+        "en": "Food and water bowls",
+        "ru": "Миски для корма и воды",
+        "pl": "Miski na karmę i wodę",
+        "uk": "Миски для корму й води"
+      }
+    },
+    {
+      "id": "pet-medications",
+      "importance": "essential",
+      "name": {
+        "en": "Regular pet medications, if needed",
+        "ru": "Лекарства, которые питомец принимает регулярно",
+        "pl": "Leki przyjmowane przez zwierzę na stałe",
+        "uk": "Ліки, які тварина приймає регулярно"
+      },
+      "recommendation": {
+        "en": "Pack a spare supply with your vet's instructions",
+        "ru": "Возьмите запас лекарств и указания ветеринара по их приёму",
+        "pl": "Spakuj zapas leków i zalecenia weterynarza dotyczące ich podawania",
+        "uk": "Візьміть запас ліків та вказівки ветеринара щодо їх застосування"
       }
     },
     {
       "id": "vet-records",
       "importance": "essential",
       "name": {
-        "en": "Vet records",
-        "ru": "Ветеринарные карточки",
-        "pl": "Dokumenty weterynaryjne",
-        "uk": "Ветеринарні картки"
+        "en": "Copies of veterinary and vaccination records",
+        "ru": "Копии ветеринарных документов и сведений о прививках",
+        "pl": "Kopie dokumentacji weterynaryjnej i zaświadczeń o szczepieniach",
+        "uk": "Копії ветеринарних документів і відомостей про щеплення"
+      },
+      "recommendation": {
+        "en": "Keep in a waterproof pouch with your vet's phone number and the microchip number, if applicable",
+        "ru": "Храните в водонепроницаемом пакете вместе с номером телефона ветеринара и номером чипа, если он есть",
+        "pl": "Przechowuj w wodoodpornej saszetce razem z numerem telefonu weterynarza i numerem czipa, jeśli zwierzę go ma",
+        "uk": "Зберігайте у водонепроникному пакеті разом із номером телефону ветеринара та номером чипа, якщо він є"
+      }
+    },
+    {
+      "id": "waste-supplies",
+      "importance": "essential",
+      "name": {
+        "en": "Pet waste bags or litter box and litter",
+        "ru": "Пакеты для уборки за питомцем или лоток с наполнителем",
+        "pl": "Woreczki na odchody lub kuweta ze żwirkiem",
+        "uk": "Пакети для прибирання за твариною або лоток із наповнювачем"
+      }
+    },
+    {
+      "id": "pet-first-aid-kit",
+      "importance": "optional",
+      "name": {
+        "en": "Pet first aid kit",
+        "ru": "Ветеринарная аптечка",
+        "pl": "Apteczka dla zwierząt",
+        "uk": "Ветеринарна аптечка"
+      }
+    },
+    {
+      "id": "pet-photo",
+      "importance": "optional",
+      "name": {
+        "en": "Recent photo of you with your pet",
+        "ru": "Недавнее фото, где вы вместе с питомцем",
+        "pl": "Aktualne zdjęcie, na którym jesteś razem ze zwierzęciem",
+        "uk": "Нещодавнє фото, на якому ви разом із твариною"
+      }
+    },
+    {
+      "id": "blanket",
+      "importance": "optional",
+      "name": {
+        "en": "Familiar blanket or towel",
+        "ru": "Привычная для питомца подстилка или полотенце",
+        "pl": "Koc lub ręcznik, który zwierzę zna",
+        "uk": "Звична для тварини підстилка або рушник"
+      }
+    },
+    {
+      "id": "toy",
+      "importance": "optional",
+      "name": {
+        "en": "Favorite toy",
+        "ru": "Любимая игрушка",
+        "pl": "Ulubiona zabawka",
+        "uk": "Улюблена іграшка"
       }
     }
   ]
