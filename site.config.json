@@ -1,6 +1,6 @@
 {
   "appStoreUrl": null,
-  "googlePlayUrl": null,
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.kitkeep.app",
   "supportEmail": "kitkeep.app@gmail.com",
   "templateRequests": "https://kitkeep-template-requests.weberlancer.workers.dev/v1/template-requests"
 }
